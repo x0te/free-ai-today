@@ -1,0 +1,152 @@
+<!doctype html>
+  <html lang="zh-Hans">
+  <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cloudflare Workers AI 聊天机器人 免费使用方法 · 今日免费 AI</title>
+  <meta name="description" content="免费 API 每天 10,000 神经元 → gpt-oss-20b 约可输出 36 万 token。注册：Cloudflare 账号。水印：不适用。">
+  <link rel="canonical" href="https://free-ai.today/zh/t/cloudflare-workers-ai-chat/">
+<link rel="alternate" hreflang="ko" href="https://free-ai.today/t/cloudflare-workers-ai-chat/">
+<link rel="alternate" hreflang="en" href="https://free-ai.today/en/t/cloudflare-workers-ai-chat/">
+<link rel="alternate" hreflang="zh-Hans" href="https://free-ai.today/zh/t/cloudflare-workers-ai-chat/">
+<link rel="alternate" hreflang="ja" href="https://free-ai.today/ja/t/cloudflare-workers-ai-chat/">
+<link rel="alternate" hreflang="fr" href="https://free-ai.today/fr/t/cloudflare-workers-ai-chat/">
+<link rel="alternate" hreflang="es" href="https://free-ai.today/es/t/cloudflare-workers-ai-chat/">
+<link rel="alternate" hreflang="x-default" href="https://free-ai.today/en/t/cloudflare-workers-ai-chat/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="今日免费 AI">
+  <meta property="og:title" content="Cloudflare Workers AI 聊天机器人 免费使用方法 · 今日免费 AI">
+  <meta property="og:description" content="免费 API 每天 10,000 神经元 → gpt-oss-20b 约可输出 36 万 token。注册：Cloudflare 账号。水印：不适用。">
+  <meta property="og:url" content="https://free-ai.today/zh/t/cloudflare-workers-ai-chat/">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:image" content="https://free-ai.today/og-zh.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="今日免费 AI — 当下可以免费使用的生成式 AI，每日整理">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cloudflare Workers AI 聊天机器人 免费使用方法 · 今日免费 AI">
+  <meta name="twitter:description" content="免费 API 每天 10,000 神经元 → gpt-oss-20b 约可输出 36 万 token。注册：Cloudflare 账号。水印：不适用。">
+  <meta name="twitter:image" content="https://free-ai.today/og-zh.png">
+  <script>try{var m=localStorage.getItem('theme');if(m==='light'||m==='dark')document.documentElement.dataset.theme=m}catch(e){}document.documentElement.classList.add('js')</script>
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e0e0e" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/icon-512.png" type="image/png" sizes="512x512">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="alternate" type="application/rss+xml" title="今日免费 AI 更新" href="/zh/feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="今日免费 AI 每周汇总" href="/zh/weekly.xml">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://free-ai.today/zh/t/cloudflare-workers-ai-chat/#page","url":"https://free-ai.today/zh/t/cloudflare-workers-ai-chat/","name":"Cloudflare Workers AI 聊天机器人 免费使用方法","description":"免费 API 每天 10,000 神经元 → gpt-oss-20b 约可输出 36 万 token。注册：Cloudflare 账号。水印：不适用。","inLanguage":"zh-Hans","isPartOf":{"@id":"https://free-ai.today/zh/#site"},"dateModified":"2026-12-23","lastReviewed":"2026-12-23","about":{"@type":"Thing","name":"Cloudflare Workers AI","url":"https://developers.cloudflare.com/workers-ai/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://free-ai.today/zh/"},{"@type":"ListItem","position":2,"name":"聊天机器人","item":"https://free-ai.today/zh/c/chat/"},{"@type":"ListItem","position":3,"name":"Cloudflare Workers AI","item":"https://free-ai.today/zh/t/cloudflare-workers-ai-chat/"}]}]}</script>
+  </head>
+  <body>
+  <header class="site-head">
+    <div class="wrap head-top">
+      <a class="brand" href="/zh/"><span class="brand-dot" aria-hidden="true"></span>今日免费 AI</a>
+      <nav class="head-links">
+        <div class="head-pages">
+        <a href="/zh/pick/">帮我选</a>
+        <a href="/zh/models/">按模型</a>
+        <a href="/zh/updates/">更新</a>
+        <a href="/zh/board/">爆料<span class="head-wide">·提问</span></a>
+        </div>
+        <details class="lang-menu"><summary aria-label="选择语言" title="选择语言"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c2.6 2.5 3.9 5.5 3.9 9S14.600 18.500 12 21c-2.600-2.500-3.900-5.500-3.900-9S9.400 5.500 12 3z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>ZH</span></summary><ul><li><a href="/t/cloudflare-workers-ai-chat/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/en/t/cloudflare-workers-ai-chat/" lang="en" hreflang="en">English</a></li><li><a href="/zh/t/cloudflare-workers-ai-chat/" lang="zh-Hans" hreflang="zh-Hans" aria-current="true">简体中文</a></li><li><a href="/ja/t/cloudflare-workers-ai-chat/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/fr/t/cloudflare-workers-ai-chat/" lang="fr" hreflang="fr">Français</a></li><li><a href="/es/t/cloudflare-workers-ai-chat/" lang="es" hreflang="es">Español</a></li></ul></details>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="切换浅色/深色主题" title="切换主题">
+          <svg class="i-moon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </nav>
+    </div>
+    <nav class="wrap cat-nav" aria-label="分类">
+      <a href="/zh/">全部</a><a href="/zh/c/image/">图像</a><a href="/zh/c/video/">视频</a><a href="/zh/c/music/">音乐</a><a href="/zh/c/voice/">语音</a><a href="/zh/c/chat/" aria-current="page">聊天机器人</a><a href="/zh/c/code/">编程</a><a href="/zh/c/3d/">3D·其他</a>
+    </nav>
+  </header>
+  
+  <main class="wrap">
+  <article class="post">
+    <nav class="crumbs" aria-label="当前位置"><a href="/zh/">首页</a><span aria-hidden="true">/</span><a href="/zh/c/chat/">聊天机器人</a><span aria-hidden="true">/</span><span aria-current="page">Cloudflare Workers AI</span></nav>
+    <header class="post-head">
+      <img class="logo" src="/logos/cloudflare.png" alt="Cloudflare Workers AI 徽标" width="44" height="44" loading="lazy">
+      <div>
+        <h1>Cloudflare Workers AI</h1>
+        <p class="muted">Cloudflare · <span class="tag tag-line">Wrapper</span> · <time datetime="2026-12-23" title="最后核实 2026-12-23 · 最后变更 2026-12-23">12月23日 核实</time></p>
+      </div>
+    </header>
+    <ul class="model-chips"><li><a href="/zh/models/#chat-gpt-oss-20b" title="各网站免费额度对比">gpt-oss-20b</a></li><li>GLM-4.7-Flash</li><li>Gemma 4 26B</li><li><a href="/zh/models/#chat-nvidia-nemotron-3-super-120b" title="各网站免费额度对比">NVIDIA Nemotron 3 Super 120B</a></li></ul>
+    <p class="headline">免费 API 每天 10,000 神经元 → gpt-oss-20b 约可输出 36 万 token</p>
+    
+    
+    <dl class="facts"><div><dt>免费额度</dt><dd>每天 10,000 神经元（所有模型合计）。gpt-oss-20b 每 100 万输出 token 消耗 27,273 神经元，因此只算输出每天约 36 万 token</dd></div><div><dt>刷新周期</dt><dd>每日（UTC 0 点 = 韩国时间上午 9 点）</dd></div><div><dt>水印</dt><dd>不适用</dd></div><div><dt>商业用途</dt><dd>不明（需查看各模型的许可）</dd></div><div><dt>注册</dt><dd>Cloudflare 账号</dd></div><div><dt>韩国可用性</dt><dd>网站在韩国可以打开（注册步骤未核实）</dd></div><div><dt>限制·备注</dt><dd>这是 API，不是聊天应用。与图像、语音模型共用神经元额度。部分模型在免费方案下会返回 403 错误。</dd></div></dl>
+    <p><a class="cta" href="https://developers.cloudflare.com/workers-ai/" target="_blank" rel="noopener">前往 Cloudflare Workers AI ↗</a></p>
+    <h2>简介</h2>
+    <p>通过 API 调用 Cloudflare 服务器上开放权重模型的开发者服务。免费方案每天也有 10,000 神经元（用量单位），超出后不会计费，而是请求失败。Kimi K2.6、GLM-5.2 及以上、DeepSeek V4 系列等重型模型需要付费支付方式。</p>
+    <h2>使用方法</h2><ol class="steps"><li>注册 Cloudflare，在控制台打开 Workers AI。</li><li>创建 API 令牌，选择免费方案可用的模型。</li><li>通过 REST API 调用，并在控制台查看神经元用量。</li></ol>
+    <section class="guide"><link rel="stylesheet" href="/guide.css">
+<h2>看图跟着做</h2>
+<p class="muted guide-note">截图取自韩文环境，未作改动。按钮名称可能因你使用的语言而不同。</p>
+<div class="guide-view guide-wide"><p class="muted">PC画面 · 截图于 2026-12-23</p>
+<ol class="guide-shots guide-shots-d"><li><ol class="guide-acts"><li value="1"><b class="guide-n" aria-hidden="true">1</b><span>点击左侧的“Models”。</span></li></ol>
+<div class="guide-shot"><img src="/guides/cloudflare-workers-ai-chat/d1.webp" width="1200" height="750" loading="lazy" decoding="async" alt="1. 点击左侧的“Models”。"><i class="guide-box pin-right" style="left:0.9%;top:35.7%;width:23.1%;height:5.6%" aria-hidden="true"><b class="guide-n">1</b></i></div></li><li><ol class="guide-acts"><li value="2"><b class="guide-n" aria-hidden="true">2</b><span>输入要使用的模型名称。</span></li><li value="3"><b class="guide-n" aria-hidden="true">3</b><span>点击“gpt-oss-20b”。</span></li></ol>
+<div class="guide-shot"><img src="/guides/cloudflare-workers-ai-chat/d2.webp" width="1200" height="750" loading="lazy" decoding="async" alt="2. 输入要使用的模型名称。 3. 点击“gpt-oss-20b”。"><i class="guide-box" style="left:26.6%;top:44.2%;width:31.1%;height:6.7%" aria-hidden="true"><b class="guide-n">2</b></i><i class="guide-box" style="left:26.7%;top:56.6%;width:70.8%;height:32.3%" aria-hidden="true"><b class="guide-n">3</b></i></div></li><li><ol class="guide-acts"><li value="4"><b class="guide-n" aria-hidden="true">4</b><span>点击“Log in”按钮。</span></li></ol>
+<div class="guide-shot"><img src="/guides/cloudflare-workers-ai-chat/d3.webp" width="1200" height="750" loading="lazy" decoding="async" alt="4. 点击“Log in”按钮。"><i class="guide-box" style="left:91.4%;top:0.7%;width:6.2%;height:6.1%" aria-hidden="true"><b class="guide-n">4</b></i></div></li><li><ol class="guide-acts"><li value="5"><b class="guide-n" aria-hidden="true">5</b><span>没有账号请点击“Sign up”。</span></li></ol>
+<div class="guide-shot"><img src="/guides/cloudflare-workers-ai-chat/d4.webp" width="1200" height="750" loading="lazy" decoding="async" alt="5. 没有账号请点击“Sign up”。"><i class="guide-box" style="left:92.1%;top:3.2%;width:6.9%;height:6.1%" aria-hidden="true"><b class="guide-n">5</b></i></div></li><li><ol class="guide-acts"><li value="6"><b class="guide-n" aria-hidden="true">6</b><span>用邮箱地址注册或登录。</span></li></ol>
+<div class="guide-shot"><img src="/guides/cloudflare-workers-ai-chat/d5.webp" width="1200" height="750" loading="lazy" decoding="async" alt="6. 用邮箱地址注册或登录。"><i class="guide-box" style="left:30.3%;top:25.6%;width:38.2%;height:25.9%" aria-hidden="true"><b class="guide-n">6</b></i></div></li></ol>
+<p class="guide-end">登录之后的步骤正在准备中。</p></div><div class="guide-view guide-narrow"><p class="muted">手机画面 · 截图于 2026-12-23</p>
+<ol class="guide-shots guide-shots-m"><li><ol class="guide-acts"><li value="1"><b class="guide-n" aria-hidden="true">1</b><span>点击页面最下方的“Log In”。</span></li></ol>
+<div class="guide-shot"><img src="/guides/cloudflare-workers-ai-chat/m1.webp" width="390" height="700" loading="lazy" decoding="async" alt="1. 点击页面最下方的“Log In”。"><i class="guide-box pin-right" style="left:3.1%;top:47.9%;width:17.2%;height:4.3%" aria-hidden="true"><b class="guide-n">1</b></i></div></li><li><ol class="guide-acts"><li value="2"><b class="guide-n" aria-hidden="true">2</b><span>没有账号请点击“Sign up”。</span></li></ol>
+<div class="guide-shot"><img src="/guides/cloudflare-workers-ai-chat/m2.webp" width="390" height="700" loading="lazy" decoding="async" alt="2. 没有账号请点击“Sign up”。"><i class="guide-box" style="left:75.8%;top:3.4%;width:21.4%;height:6.6%" aria-hidden="true"><b class="guide-n">2</b></i></div></li><li><ol class="guide-acts"><li value="3"><b class="guide-n" aria-hidden="true">3</b><span>用邮箱地址注册或登录。</span></li></ol>
+<div class="guide-shot"><img src="/guides/cloudflare-workers-ai-chat/m3.webp" width="390" height="700" loading="lazy" decoding="async" alt="3. 用邮箱地址注册或登录。"><i class="guide-box" style="left:10.3%;top:27%;width:79.5%;height:30.7%" aria-hidden="true"><b class="guide-n">3</b></i></div></li></ol>
+<p class="guide-end">登录之后的步骤正在准备中。</p></div>
+</section>
+    <h2>其他可免费使用同款模型的网站</h2><ol class="rows rows-compact"><li class="row" data-flags="wrapper daily" data-q="openrouter openrouter nvidia nemotron 3 ultra 550b nvidia nemotron 3 super 120b thinking machines inkling / inkling small qwen3.8 27b poolside laguna s 2.1 cohere north mini code dots3-note preview openrouter 免费（:free）模型：每天 50 次请求，可用 nemotron 3 ultra、inkling、qwen3.8 等 20 多种（网页聊天、api） 每日刷新 api 新模型 无需绑卡 需要登录 聊天机器人" data-score="0.560" data-updated="2026-10-23">
+    <a href="/zh/t/openrouter-chat/">
+      <img class="logo" src="/logos/openrouter.png" alt="OpenRouter 徽标" width="28" height="28" loading="lazy">
+      <div class="row-main">
+        <div class="row-title"><span class="hot" title="近 30 天社区提及量靠前">🔥</span><strong>OpenRouter</strong><span class="row-models">NVIDIA Nemotron 3 Ultra 550B · NVIDIA Nemotron 3 Super 120B · Thinking Machines Inkling / Inkling Small · Qwen3.8 27B 等另外 3 个</span></div>
+        <div class="row-head">OpenRouter 免费（:free）模型：每天 50 次请求，可用 Nemotron 3 Ultra、Inkling、Qwen3.8 等 20 多种（网页聊天、API）</div>
+        <div class="row-meta"><span class="tag">聊天机器人</span><span class="tag tag-line">Wrapper</span><span>每日刷新</span><span class="row-checked">12月22日 核实</span></div>
+      </div>
+      <time class="row-date" datetime="2026-12-22" title="最后核实 2026-12-22 · 最后变更 2026-10-23">12月22日 核实</time>
+    </a>
+  </li><li class="row" data-flags="wrapper daily" data-q="groqcloud playground groq gpt-oss-120b gpt-oss-20b qwen3.8 27b whisper large v3 / v3 turbo（语音识别） orpheus tts（英语、阿拉伯语） groq 免费 api 和 playground：gpt-oss-120b、qwen3.8 27b 每天 1,000 次请求，每秒 500~1000 token 的超高速 每日刷新 api 超高速 无需绑卡 需要登录 聊天机器人" data-score="0.314" data-updated="2026-09-29">
+    <a href="/zh/t/groq-chat/">
+      <img class="logo" src="/logos/groq.png" alt="GroqCloud Playground 徽标" width="28" height="28" loading="lazy">
+      <div class="row-main">
+        <div class="row-title"><strong>GroqCloud Playground</strong><span class="row-models">gpt-oss-120b · gpt-oss-20b · Qwen3.8 27B · Whisper Large v3 / v3 Turbo（语音识别） 等另外 1 个</span></div>
+        <div class="row-head">Groq 免费 API 和 Playground：gpt-oss-120b、Qwen3.8 27B 每天 1,000 次请求，每秒 500~1000 token 的超高速</div>
+        <div class="row-meta"><span class="tag">聊天机器人</span><span class="tag tag-line">Wrapper</span><span>每日刷新</span><span class="row-checked">12月22日 核实</span></div>
+      </div>
+      <time class="row-date" datetime="2026-12-22" title="最后核实 2026-12-22 · 最后变更 2026-09-29">12月22日 核实</time>
+    </a>
+  </li></ol>
+    <h2>Cloudflare Workers AI 的其他免费功能</h2><ol class="rows rows-compact"><li class="row" data-flags="wrapper daily" data-q="cloudflare workers ai（图像） cloudflare flux.1 schnell leonardo lucid origin 免费 api 每天 10,000 神经元 → 约 170 张 flux.1 schnell 1024×1024（按 4 步计算） 每日刷新 api 面向开发者 开放模型 图像" data-score="0.134" data-updated="2026-12-23">
+    <a href="/zh/t/cloudflare-workers-ai-image/">
+      <img class="logo" src="/logos/cloudflare.png" alt="Cloudflare Workers AI（图像） 徽标" width="28" height="28" loading="lazy">
+      <div class="row-main">
+        <div class="row-title"><strong>Cloudflare Workers AI（图像）</strong><span class="row-models">FLUX.1 Schnell · Leonardo Lucid Origin</span><span class="badge badge-new">NEW</span></div>
+        <div class="row-head">免费 API 每天 10,000 神经元 → 约 170 张 FLUX.1 Schnell 1024×1024（按 4 步计算）</div>
+        <div class="row-meta"><span class="tag">图像</span><span class="tag tag-line">Wrapper</span><span>每日刷新</span><span class="row-checked">12月23日 核实</span></div>
+      </div>
+      <time class="row-date" datetime="2026-12-23" title="最后核实 2026-12-23 · 最后变更 2026-12-23">12月23日 核实</time>
+    </a>
+  </li></ol>
+    <h2>来源</h2><ul class="sources"><li><span class="stype">官方</span><a href="https://developers.cloudflare.com/workers-ai/platform/pricing/" target="_blank" rel="noopener nofollow">Workers AI 价格（官方）</a><span class="muted"> · 2026-12</span></li><li><span class="stype">官方</span><a href="https://developers.cloudflare.com/changelog/post/2026-07-28-models-require-workers-paid/" target="_blank" rel="noopener nofollow">Workers AI 部分模型转为付费的公告（官方）</a><span class="muted"> · 2026-07</span></li><li><span class="stype">社区</span><a href="https://www.mintlify.com/cheahjs/free-llm-api-resources/providers/free/cloudflare-workers-ai" target="_blank" rel="noopener nofollow">free-llm-api-resources 整理（Cloudflare Workers AI）</a><span class="muted"> · 2026-12</span></li></ul>
+    <p class="verify">热度：近 30 天社区提及约 18 次（DC Inside 0 · HN 16 · 海外等社区 2）<br>最后核实 2026-12-23 · 最后变更 2026-12-23 · 可信度 <span class="conf conf-high">可信</span> · 收录于 2026-12-23<br>免费条件可能不经通知就变动。如发现信息有误或已变化，请在下方评论告诉我们。</p>
+    <section class="comments"><h2>评论 · 使用感受</h2><div class="giscus-slot"
+    data-repo="x0te/free-ai" data-repo-id="R_kgDOUxlQBw"
+    data-category="Announcements" data-category-id="DIC_kwDOUxlQB84DGoCs"
+    data-mapping="specific" data-term="tool:cloudflare-workers-ai-chat" data-strict="1"
+    data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top"
+    data-lang="zh-CN" data-loading="lazy"></div></section>
+  </article>
+  </main>
+  <footer class="wrap site-foot">
+    <p><a href="/zh/articles/">指南</a> · <a href="/zh/weekly/">每周汇总</a> · <a href="/zh/ending/">免费结束提醒</a></p>
+    <p>今日免费 AI · 最后更新 2026-12-26 · 免费政策随时可能变动，使用前请查看官方页面。</p>
+    <p>本页译自韩文原文。尚未翻译或原文已有改动的部分会显示为韩文。 <a href="/t/cloudflare-workers-ai-chat/" lang="ko" hreflang="ko">查看韩文原文</a></p>
+    <p>徽标和商标归各公司所有。 · <a href="/zh/feed.xml">RSS</a> · <a href="/zh/data.json">JSON</a> · <a href="https://github.com/x0te/free-ai">GitHub</a></p>
+  </footer>
+  <script src="/app.js" defer></script>
+  </body>
+  </html>

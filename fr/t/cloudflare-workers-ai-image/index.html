@@ -1,0 +1,152 @@
+<!doctype html>
+  <html lang="fr">
+  <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cloudflare Workers AI (images) : comment l’utiliser gratuitement · L’IA gratuite du jour</title>
+  <meta name="description" content="API gratuite : 10 000 neurones par jour → environ 170 images FLUX.1 Schnell 1024×1024 (calcul à 4 étapes). Inscription : Compte Cloudflare. Filigrane : In…">
+  <link rel="canonical" href="https://free-ai.today/fr/t/cloudflare-workers-ai-image/">
+<link rel="alternate" hreflang="ko" href="https://free-ai.today/t/cloudflare-workers-ai-image/">
+<link rel="alternate" hreflang="en" href="https://free-ai.today/en/t/cloudflare-workers-ai-image/">
+<link rel="alternate" hreflang="zh-Hans" href="https://free-ai.today/zh/t/cloudflare-workers-ai-image/">
+<link rel="alternate" hreflang="ja" href="https://free-ai.today/ja/t/cloudflare-workers-ai-image/">
+<link rel="alternate" hreflang="fr" href="https://free-ai.today/fr/t/cloudflare-workers-ai-image/">
+<link rel="alternate" hreflang="es" href="https://free-ai.today/es/t/cloudflare-workers-ai-image/">
+<link rel="alternate" hreflang="x-default" href="https://free-ai.today/en/t/cloudflare-workers-ai-image/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="L’IA gratuite du jour">
+  <meta property="og:title" content="Cloudflare Workers AI (images) : comment l’utiliser gratuitement · L’IA gratuite du jour">
+  <meta property="og:description" content="API gratuite : 10 000 neurones par jour → environ 170 images FLUX.1 Schnell 1024×1024 (calcul à 4 étapes). Inscription : Compte Cloudflare. Filigrane : In…">
+  <meta property="og:url" content="https://free-ai.today/fr/t/cloudflare-workers-ai-image/">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:image" content="https://free-ai.today/og-fr.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="L’IA gratuite du jour — les IA génératives gratuites du moment, recensées chaque jour">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cloudflare Workers AI (images) : comment l’utiliser gratuitement · L’IA gratuite du jour">
+  <meta name="twitter:description" content="API gratuite : 10 000 neurones par jour → environ 170 images FLUX.1 Schnell 1024×1024 (calcul à 4 étapes). Inscription : Compte Cloudflare. Filigrane : In…">
+  <meta name="twitter:image" content="https://free-ai.today/og-fr.png">
+  <script>try{var m=localStorage.getItem('theme');if(m==='light'||m==='dark')document.documentElement.dataset.theme=m}catch(e){}document.documentElement.classList.add('js')</script>
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e0e0e" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/icon-512.png" type="image/png" sizes="512x512">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="alternate" type="application/rss+xml" title="L’IA gratuite du jour : mises à jour" href="/fr/feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="L’IA gratuite du jour : résumé de la semaine" href="/fr/weekly.xml">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://free-ai.today/fr/t/cloudflare-workers-ai-image/#page","url":"https://free-ai.today/fr/t/cloudflare-workers-ai-image/","name":"Cloudflare Workers AI (images) : comment l’utiliser gratuitement","description":"API gratuite : 10 000 neurones par jour → environ 170 images FLUX.1 Schnell 1024×1024 (calcul à 4 étapes). Inscription : Compte Cloudflare. Filigrane : In…","inLanguage":"fr","isPartOf":{"@id":"https://free-ai.today/fr/#site"},"dateModified":"2026-12-23","lastReviewed":"2026-12-23","about":{"@type":"Thing","name":"Cloudflare Workers AI (images)","url":"https://developers.cloudflare.com/workers-ai/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://free-ai.today/fr/"},{"@type":"ListItem","position":2,"name":"Image","item":"https://free-ai.today/fr/c/image/"},{"@type":"ListItem","position":3,"name":"Cloudflare Workers AI (images)","item":"https://free-ai.today/fr/t/cloudflare-workers-ai-image/"}]}]}</script>
+  </head>
+  <body>
+  <header class="site-head">
+    <div class="wrap head-top">
+      <a class="brand" href="/fr/"><span class="brand-dot" aria-hidden="true"></span>L’IA gratuite du jour</a>
+      <nav class="head-links">
+        <div class="head-pages">
+        <a href="/fr/pick/">Choisir</a>
+        <a href="/fr/models/">Modèles</a>
+        <a href="/fr/updates/">Journal</a>
+        <a href="/fr/board/">Forum<span class="head-wide"> et questions</span></a>
+        </div>
+        <details class="lang-menu"><summary aria-label="Choisir la langue" title="Choisir la langue"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c2.6 2.5 3.9 5.5 3.9 9S14.600 18.500 12 21c-2.600-2.500-3.900-5.500-3.900-9S9.400 5.500 12 3z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>FR</span></summary><ul><li><a href="/t/cloudflare-workers-ai-image/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/en/t/cloudflare-workers-ai-image/" lang="en" hreflang="en">English</a></li><li><a href="/zh/t/cloudflare-workers-ai-image/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/ja/t/cloudflare-workers-ai-image/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/fr/t/cloudflare-workers-ai-image/" lang="fr" hreflang="fr" aria-current="true">Français</a></li><li><a href="/es/t/cloudflare-workers-ai-image/" lang="es" hreflang="es">Español</a></li></ul></details>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Basculer entre thème clair et thème sombre" title="Changer de thème">
+          <svg class="i-moon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </nav>
+    </div>
+    <nav class="wrap cat-nav" aria-label="Catégories">
+      <a href="/fr/">Tout</a><a href="/fr/c/image/" aria-current="page">Image</a><a href="/fr/c/video/">Vidéo</a><a href="/fr/c/music/">Musique</a><a href="/fr/c/voice/">Voix</a><a href="/fr/c/chat/">Chat</a><a href="/fr/c/code/">Code</a><a href="/fr/c/3d/">3D et autres</a>
+    </nav>
+  </header>
+  
+  <main class="wrap">
+  <article class="post">
+    <nav class="crumbs" aria-label="Vous êtes ici"><a href="/fr/">Accueil</a><span aria-hidden="true">/</span><a href="/fr/c/image/">Image</a><span aria-hidden="true">/</span><span aria-current="page">Cloudflare Workers AI (images)</span></nav>
+    <header class="post-head">
+      <img class="logo" src="/logos/cloudflare.png" alt="Logo de Cloudflare Workers AI (images)" width="44" height="44" loading="lazy">
+      <div>
+        <h1>Cloudflare Workers AI (images)</h1>
+        <p class="muted">Cloudflare · <span class="tag tag-line">Wrapper</span> · <time datetime="2026-12-23" title="Dernière vérification : 2026-12-23 · Dernière modification : 2026-12-23">Vérifié le 23 déc.</time></p>
+      </div>
+    </header>
+    <ul class="model-chips"><li><a href="/fr/models/#image-flux-1-schnell" title="Comparer les limites gratuites par site">FLUX.1 Schnell</a></li><li>Leonardo Lucid Origin</li></ul>
+    <p class="headline">API gratuite : 10 000 neurones par jour → environ 170 images FLUX.1 Schnell 1024×1024 (calcul à 4 étapes)</p>
+    
+    
+    <dl class="facts"><div><dt>Limite gratuite</dt><dd>10 000 neurones par jour. FLUX.1 Schnell : 4,8 neurones par tuile 512×512 + 9,6 neurones par étape → environ 58 neurones en 1024×1024 et 4 étapes</dd></div><div><dt>Recharge</dt><dd>Chaque jour (0 h UTC = 9 h, heure de Corée)</dd></div><div><dt>Filigrane</dt><dd>Inconnu</dd></div><div><dt>Usage commercial</dt><dd>Inconnu (licence à vérifier pour chaque modèle)</dd></div><div><dt>Inscription</dt><dd>Compte Cloudflare</dd></div><div><dt>Utilisation en Corée</dt><dd>Le site s’ouvre depuis la Corée (étape d’inscription non vérifiée)</dd></div><div><dt>Limites et remarques</dt><dd>S’utilise par API, sans interface web. Le quota de neurones est partagé avec les modèles de texte. Nombre d’images calculé à partir des tarifs officiels.</dd></div></dl>
+    <p><a class="cta" href="https://developers.cloudflare.com/workers-ai/" target="_blank" rel="noopener">Aller sur Cloudflare Workers AI (images) ↗</a></p>
+    <h2>Présentation</h2>
+    <p>Créer des images avec l’API d’IA pour développeurs de Cloudflare. 10 000 neurones sont gratuits chaque jour, ce qui donne beaucoup d’images avec le léger FLUX.1 Schnell. Lucid Origin consomme bien plus de neurones par image : seulement quelques images par jour.</p>
+    <h2>Mode d’emploi</h2><ol class="steps"><li>Inscrivez-vous sur Cloudflare et ouvrez Workers AI.</li><li>Créez un jeton API.</li><li>Envoyez un prompt au modèle flux-1-schnell pour recevoir une image.</li></ol>
+    <section class="guide"><link rel="stylesheet" href="/guide.css">
+<h2>Suivre pas à pas à l’écran</h2>
+<p class="muted guide-note">Ces captures ont été faites dans un environnement en coréen et sont montrées telles quelles. Le nom des boutons peut varier selon votre langue.</p>
+<div class="guide-view guide-wide"><p class="muted">Écran PC · capture du 2026-12-23</p>
+<ol class="guide-shots guide-shots-d"><li><ol class="guide-acts"><li value="1"><b class="guide-n" aria-hidden="true">1</b><span>À gauche, cliquez sur « Models ».</span></li></ol>
+<div class="guide-shot"><img src="/guides/cloudflare-workers-ai-image/d1.webp" width="1200" height="750" loading="lazy" decoding="async" alt="1. À gauche, cliquez sur « Models »."><i class="guide-box pin-right" style="left:0.9%;top:35.7%;width:23.1%;height:5.6%" aria-hidden="true"><b class="guide-n">1</b></i></div></li><li><ol class="guide-acts"><li value="2"><b class="guide-n" aria-hidden="true">2</b><span>Saisissez le nom du modèle à utiliser.</span></li><li value="3"><b class="guide-n" aria-hidden="true">3</b><span>Cliquez sur « flux-1-schnell ».</span></li></ol>
+<div class="guide-shot"><img src="/guides/cloudflare-workers-ai-image/d2.webp" width="1200" height="750" loading="lazy" decoding="async" alt="2. Saisissez le nom du modèle à utiliser. 3. Cliquez sur « flux-1-schnell »."><i class="guide-box" style="left:26.6%;top:44.2%;width:31.1%;height:6.7%" aria-hidden="true"><b class="guide-n">2</b></i><i class="guide-box" style="left:26.7%;top:56.6%;width:70.8%;height:32.3%" aria-hidden="true"><b class="guide-n">3</b></i></div></li><li><ol class="guide-acts"><li value="4"><b class="guide-n" aria-hidden="true">4</b><span>Cliquez sur « Log in ».</span></li></ol>
+<div class="guide-shot"><img src="/guides/cloudflare-workers-ai-image/d3.webp" width="1200" height="750" loading="lazy" decoding="async" alt="4. Cliquez sur « Log in »."><i class="guide-box" style="left:91.4%;top:0.7%;width:6.2%;height:6.1%" aria-hidden="true"><b class="guide-n">4</b></i></div></li><li><ol class="guide-acts"><li value="5"><b class="guide-n" aria-hidden="true">5</b><span>Si vous n’avez pas de compte, cliquez sur « Sign up ».</span></li></ol>
+<div class="guide-shot"><img src="/guides/cloudflare-workers-ai-image/d4.webp" width="1200" height="750" loading="lazy" decoding="async" alt="5. Si vous n’avez pas de compte, cliquez sur « Sign up »."><i class="guide-box" style="left:92.1%;top:3.2%;width:6.9%;height:6.1%" aria-hidden="true"><b class="guide-n">5</b></i></div></li><li><ol class="guide-acts"><li value="6"><b class="guide-n" aria-hidden="true">6</b><span>Inscrivez-vous ou connectez-vous avec votre adresse e-mail.</span></li></ol>
+<div class="guide-shot"><img src="/guides/cloudflare-workers-ai-image/d5.webp" width="1200" height="750" loading="lazy" decoding="async" alt="6. Inscrivez-vous ou connectez-vous avec votre adresse e-mail."><i class="guide-box" style="left:30.3%;top:25.6%;width:38.2%;height:25.9%" aria-hidden="true"><b class="guide-n">6</b></i></div></li></ol>
+<p class="guide-end">Les étapes après la connexion sont en préparation.</p></div><div class="guide-view guide-narrow"><p class="muted">Écran Téléphone · capture du 2026-12-23</p>
+<ol class="guide-shots guide-shots-m"><li><ol class="guide-acts"><li value="1"><b class="guide-n" aria-hidden="true">1</b><span>Cliquez sur « Log In » tout en bas de l’écran.</span></li></ol>
+<div class="guide-shot"><img src="/guides/cloudflare-workers-ai-image/m1.webp" width="390" height="700" loading="lazy" decoding="async" alt="1. Cliquez sur « Log In » tout en bas de l’écran."><i class="guide-box pin-right" style="left:3.1%;top:47.9%;width:17.2%;height:4.3%" aria-hidden="true"><b class="guide-n">1</b></i></div></li><li><ol class="guide-acts"><li value="2"><b class="guide-n" aria-hidden="true">2</b><span>Si vous n’avez pas de compte, cliquez sur « Sign up ».</span></li></ol>
+<div class="guide-shot"><img src="/guides/cloudflare-workers-ai-image/m2.webp" width="390" height="700" loading="lazy" decoding="async" alt="2. Si vous n’avez pas de compte, cliquez sur « Sign up »."><i class="guide-box" style="left:75.8%;top:3.4%;width:21.4%;height:6.6%" aria-hidden="true"><b class="guide-n">2</b></i></div></li><li><ol class="guide-acts"><li value="3"><b class="guide-n" aria-hidden="true">3</b><span>Inscrivez-vous ou connectez-vous avec votre adresse e-mail.</span></li></ol>
+<div class="guide-shot"><img src="/guides/cloudflare-workers-ai-image/m3.webp" width="390" height="700" loading="lazy" decoding="async" alt="3. Inscrivez-vous ou connectez-vous avec votre adresse e-mail."><i class="guide-box" style="left:10.3%;top:27%;width:79.5%;height:30.7%" aria-hidden="true"><b class="guide-n">3</b></i></div></li></ol>
+<p class="guide-end">Les étapes après la connexion sont en préparation.</p></div>
+</section>
+    <h2>Où utiliser gratuitement les mêmes modèles</h2><ol class="rows rows-compact"><li class="row" data-flags="opensource daily nowm nologin" data-q="ai horde haidra (à but non lucratif, gérée par la communauté) modèles communautaires de la famille sdxl (albedobase xl, juggernaut xl, etc.) flux.1 schnell stable cascade famille sd 1.5 ai horde : génération d’images entièrement gratuite sur les gpu de bénévoles — illimitée et sans connexion (avec file d’attente) sans connexion illimité open source entièrement gratuit image" data-score="0.023" data-updated="2026-09-30">
+    <a href="/fr/t/aihorde-image/">
+      <img class="logo" src="/logos/aihorde.png" alt="Logo de AI Horde" width="28" height="28" loading="lazy">
+      <div class="row-main">
+        <div class="row-title"><strong>AI Horde</strong><span class="row-models">Modèles communautaires de la famille SDXL (AlbedoBase XL, Juggernaut XL, etc.) · Flux.1 Schnell · Stable Cascade · Famille SD 1.5</span></div>
+        <div class="row-head">AI Horde : génération d’images entièrement gratuite sur les GPU de bénévoles — illimitée et sans connexion (avec file d’attente)</div>
+        <div class="row-meta"><span class="tag">Image</span><span class="tag tag-line">Open source</span><span>Illimité</span><span>Sans filigrane</span><span>Sans connexion</span><span class="row-checked">Vérifié le 4 déc.</span></div>
+      </div>
+      <time class="row-date" datetime="2026-12-04" title="Dernière vérification : 2026-12-04 · Dernière modification : 2026-09-30">Vérifié le 4 déc.</time>
+    </a>
+  </li><li class="row" data-flags="opensource" data-q="pollinations pollinations.ai z-image turbo flux.1 schnell flux.2 klein 4b flux.2 flex flux 1.1 pro flux.1 kontext pro moss image mai image 2.7 / 2.7 flash / 2.6 grok imagine 2 (quest access) pollinations : crédits gratuits obtenus par des quêtes, pour flux, z-image, mai image 2.7, etc. (nano banana, seedream, etc. réservés au payant) open source api connexion requise à crédits image" data-score="0.000" data-updated="2026-12-23">
+    <a href="/fr/t/pollinations-image/">
+      <img class="logo" src="/logos/pollinations.png" alt="Logo de Pollinations" width="28" height="28" loading="lazy">
+      <div class="row-main">
+        <div class="row-title"><strong>Pollinations</strong><span class="row-models">Z-Image Turbo · FLUX.1 Schnell · FLUX.2 Klein 4B · FLUX.2 Flex +5 autres</span><span class="badge">UP</span></div>
+        <div class="row-head">Pollinations : crédits gratuits obtenus par des quêtes, pour FLUX, Z-Image, MAI Image 2.7, etc. (Nano Banana, Seedream, etc. réservés au payant)</div>
+        <div class="row-meta"><span class="tag">Image</span><span class="tag tag-line">Open source</span><span class="row-checked">Vérifié le 23 déc.</span></div>
+      </div>
+      <time class="row-date" datetime="2026-12-23" title="Dernière vérification : 2026-12-23 · Dernière modification : 2026-12-23">Vérifié le 23 déc.</time>
+    </a>
+  </li></ol>
+    <h2>Autres fonctions gratuites de Cloudflare Workers AI (images)</h2><ol class="rows rows-compact"><li class="row" data-flags="wrapper daily" data-q="cloudflare workers ai cloudflare gpt-oss-20b glm-4.7-flash gemma 4 26b nvidia nemotron 3 super 120b api gratuite : 10 000 neurones par jour → environ 360 000 tokens de sortie avec gpt-oss-20b recharge quotidienne api pour développeurs poids ouverts chat" data-score="0.134" data-updated="2026-12-23">
+    <a href="/fr/t/cloudflare-workers-ai-chat/">
+      <img class="logo" src="/logos/cloudflare.png" alt="Logo de Cloudflare Workers AI" width="28" height="28" loading="lazy">
+      <div class="row-main">
+        <div class="row-title"><strong>Cloudflare Workers AI</strong><span class="row-models">gpt-oss-20b · GLM-4.7-Flash · Gemma 4 26B · NVIDIA Nemotron 3 Super 120B</span><span class="badge badge-new">NEW</span></div>
+        <div class="row-head">API gratuite : 10 000 neurones par jour → environ 360 000 tokens de sortie avec gpt-oss-20b</div>
+        <div class="row-meta"><span class="tag">Chat</span><span class="tag tag-line">Wrapper</span><span>Recharge quotidienne</span><span class="row-checked">Vérifié le 23 déc.</span></div>
+      </div>
+      <time class="row-date" datetime="2026-12-23" title="Dernière vérification : 2026-12-23 · Dernière modification : 2026-12-23">Vérifié le 23 déc.</time>
+    </a>
+  </li></ol>
+    <h2>Sources</h2><ul class="sources"><li><span class="stype">Officiel</span><a href="https://developers.cloudflare.com/workers-ai/platform/pricing/" target="_blank" rel="noopener nofollow">Tarifs Workers AI (officiel)</a><span class="muted"> · 2026-12</span></li></ul>
+    <p class="verify">Popularité : environ 18 mentions dans les communautés ces 30 derniers jours (DC Inside 0 · HN 16 · autres communautés, surtout hors de Corée 2)<br>Dernière vérification : 2026-12-23 · Dernière modification : 2026-12-23 · Fiabilité <span class="conf conf-high">Élevée</span> · Ajouté le 2026-12-23<br>Les conditions gratuites changent sans préavis. Si une information est fausse ou dépassée, dites-le-nous dans les commentaires ci-dessous.</p>
+    <section class="comments"><h2>Commentaires et avis</h2><div class="giscus-slot"
+    data-repo="x0te/free-ai" data-repo-id="R_kgDOUxlQBw"
+    data-category="Announcements" data-category-id="DIC_kwDOUxlQB84DGoCs"
+    data-mapping="specific" data-term="tool:cloudflare-workers-ai-image" data-strict="1"
+    data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top"
+    data-lang="fr" data-loading="lazy"></div></section>
+  </article>
+  </main>
+  <footer class="wrap site-foot">
+    <p><a href="/fr/articles/">Guides</a> · <a href="/fr/weekly/">Résumé de la semaine</a> · <a href="/fr/ending/">Fins de gratuité</a></p>
+    <p>L’IA gratuite du jour · Dernière mise à jour : 2026-12-26 · Les offres gratuites changent souvent : vérifiez la page officielle avant d’utiliser un service.</p>
+    <p>Cette page est traduite du coréen. Les passages pas encore traduits, ou dont l’original a changé, s’affichent en coréen. <a href="/t/cloudflare-workers-ai-image/" lang="ko" hreflang="ko">Voir l’original en coréen</a></p>
+    <p>Les logos et marques appartiennent à leurs propriétaires respectifs. · <a href="/fr/feed.xml">RSS</a> · <a href="/fr/data.json">JSON</a> · <a href="https://github.com/x0te/free-ai">GitHub</a></p>
+  </footer>
+  <script src="/app.js" defer></script>
+  </body>
+  </html>

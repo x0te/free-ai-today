@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+<title>今日の無料AI</title><link>https://free-ai.today/ja/</link><description>いま無料で使える生成AIを、毎日探してまとめています。</description><language>ja</language>
+<item><title>2026-12-26の更新 — Replit と Meta Muse の変更を反映、Playground のプレミアム回数を訂正。11 件を再確認</title><link>https://free-ai.today/ja/updates/#d2026-12-26</link><guid isPermaLink="false">update-ja/2026-12-26</guid><pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate><description>[終了] Replit — 2026-11 から Starter プランは新規登録者に提供されなくなった（新規は支払い方法が必要な Core 3 日間トライアルのみ）
+[変更] Meta Muse — 2026-12-10 に韓国で提供開始、主要機能は無料（韓国アカウントの無料枠は未確認）
+[訂正] Playground — 公式料金表に基づき、無料のプレミアムモデルクレジットを月 3 から月 6 に訂正
+[点検] 11 件を再確認（MiniMax Audio、Felo、Perchance、Qwen Chat、Recraft、Rodin、OpenAI.fm など）— その他の変更なし。公式ページ確認不可、検索要約に基づく：Felo（新規向けに 1 日 200 クレジットの期間限定提供との報道）、MiniMax Audio（月 1 万クレジットは第三者情報）、Perchance、Qwen Chat。確認できず据え置き：Meta AI、Pollo AI、Meta SAM 3D、Meta Vibes</description></item>
+<item><title>2026-12-25の更新 — 公式出典の点検と検索で12項目を再確認。OpenCodeの無料モデルのHy4 → Hy4.1 flash入れ替えを反映、CapCutの料金ページの文面をメモ。新しい無料サービス・上限変更は確認されず</title><link>https://free-ai.today/ja/updates/#d2026-12-25</link><guid isPermaLink="false">update-ja/2026-12-25</guid><pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate><description>[変更] OpenCode — 無料モデルのHy4 flashがHy4.1 flashに入れ替わり
+[変更] CapCut — 公式料金ページのFreeプランにあるSeedance 2.5 月最大100秒の表記をメモ（どのプランのものか不確実、信頼度は低のまま）
+[点検] 12項目を再確認（Magnific・Mistral Vibe・Mubert・Mureka・MusicGPT・Napkin・NightCafe・Media.io・Google Vidsなど）— その他の変更なし。公式ページを確認できず検索要約に基づくもの: Felo（日次クレジットの提供は確認、数値は未確認）、MiniMax Audio（公式規約に明記されているのは無料の日次クレジットのみ、月10,000クレジットは第三者の資料）</description></item>
+<item><title>2026-12-24の更新 — 公式出典の点検結果と検索で14項目を再確認。新しい無料サービス・上限変更は確認されず</title><link>https://free-ai.today/ja/updates/#d2026-12-24</link><guid isPermaLink="false">update-ja/2026-12-24</guid><pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate><description>[点検] 14項目を再確認（Gemini・Google 検索画像・Google Vids・Lovable・Meshy・Krea 3D・Lovartなど）— 変更なし</description></item>
+<item><title>2026-12-23の更新 — 公式ページをブラウザで直接開いて48項目を再確認。Ollama Cloud・HuggingChat・Bing Video Creatorの無料終了、Geminiアプリの無料Nano Banana 3、Bing画像のログインなし1日5枚を反映。各国のコミュニティと公式ページから新規17項目を追加。Reve・remove.bg・Soundful・AI21・Julesの無料終了と、Marbleの終了予定を反映。国別の出典調査からFree.ai・Bria・SEA-LION・Typhoon・CLōD・Public AIを追加、Google Vidsの無料動画25本キャンペーンを反映</title><link>https://free-ai.today/ja/updates/#d2026-12-23</link><guid isPermaLink="false">update-ja/2026-12-23</guid><pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate><description>[新規] Cloudflare Workers AI — 無料API 1日10,000ニューロン → gpt-oss-20b出力 約36万トークン
+[新規] Cloudflare Workers AI（画像）— 無料API 1日10,000ニューロン → FLUX.1 Schnell 1024×1024 約170枚（4ステップで計算）
+[新規] NVIDIA Build（NIM API）— 無料エンドポイントでNemotron 3 Ultra・Kimi K3.1 Proを呼び出し（1分あたり約40リクエストと報告）
+[新規] Liner — 無料 月100クレジット + 高度な検索無制限、ファイル1日1個（広告あり）
+[新規] Dezgo — ログインなしで無料 → SD 1.5系の512px画像（回数の上限は非公開）
+[新規] Kittl — 登録時1回100トークン → 画像約10〜20枚（800px、個人用）
+[新規] Kavel（動画）— 登録20クレジット + チェックイン週100クレジット → MiniMax H3 Fast 4秒480p 約2本 + 週10本
+[新規] Kavel（画像）— 登録20クレジット + チェックイン週100クレジット → 画像約4枚 + 週20枚
+[新規] AI Video Maker — ログインするとMiniMax H3 Fast 5秒480p動画が無料（透かしあり、回数の上限は非公開）
+[新規] WaveSpeed ローカル動画ジェネレーター — ログインなしで無制限 → 自分のPCのグラフィックカードで2〜5秒動画（最大832×480、音声なし）
+[新規] Fliki — 無料 月3クレジット → 720p動画約3分または音声最大12分（透かしあり）
+[新規] Rime — 毎月$50の無料利用枠 → Coda v2音声約1,000分またはMist v3約1,600分（韓国語なし）
+[新規] Inworld — 無料のOn-Demandアカウント → 音声合成最大70分 + カスタム音声5個、商用利用可
+[新規] Deepgram — 登録時1回$200クレジット（期限なし）→ Nova-3の文字起こし約43,000分、音声合成も可能（韓国語音声なし）
+[新規] Stability AI API（Stable Audio）— 登録時1回25クレジット → Stable Audio 3.0で最大6分の曲を3曲
+[新規] Softr — 無料 月5 AIクレジット → 業務用アプリの下書きをAIで作り、その後はノーコードで編集を継続
+[新規] PrintPal — 無料 月10回 → 3Dプリント用モデルを生成、STL・OBJをダウンロード（非商用）
+[終了] Jules — 読み取り専用になり無料の作業は終了、サービスは2026年12月31日に終了
+[変更] World Labs Marble — 2027年1月8日の終了を告知、新規アカウント登録は停止
+[終了] Soundful — Soundful Studioの一般公開停止により無料終了
+[変更] Rovo Dev — 単独製品の終了予定を告知（終了日は未定、少なくとも60日前に案内）
+[終了] AI21 Studio — 登録画面がなくなったため、$10の無料体験は終了として処理
+[変更] ChatGPT for Kakao — 若者向けPlus 2か月無料の企画ページがなくなり、イベント表示を削除
+[終了] Reve — 2026年9月27日の画像生成サービス終了を後から確認して反映
+[訂正] Raphael AI —「ログインなしで無制限」を「未ログインは1日の無料分まで」に訂正
+[訂正] Kimi — 韓国で使うアドレスをkimi.ai（韓国語・+82・Googleログイン）に訂正
+[訂正] Tencent Yuanbao — ログイン手段がWeChat・+86の携帯電話・QQのみであることを明記
+[終了] remove.bg — 2026年12月1日にCanvaへ移行し、無料の背景除去は終了
+[変更] Cursor — Grok Buildに名称変更、料金プランはGrokの契約に統合
+[変更] CodeBuddy — WorkBuddy Codeに名称変更、対話報酬30クレジットがチェックイン1日25クレジットに変更
+[変更] Tencent HY 3D — 新アドレスhy3d.tencent.ai、スケッチ・トポロジー機能は3D Studioに統合
+[訂正] ACE-Step 1.5 — SpaceのアドレスがACE-Music/Ace-Step-v1.5へ移動したため更新
+[変更] Vidu — 料金プラン改編を反映: Vidu Q4を追加（無料でも540p 1秒2クレジット）、Off-PeakはPremiumから
+[変更] Fish Audio — 無料APIが新しい推奨モデルS3 Pro（s3-pro-free）に引き継がれたことを公式文書で確認
+[変更] Qoder — 毎日100クレジットは11/19から無料プラン対象外（Pro体験・有料のみ）、Qoduckイベントの終了を確認
+[変更] PixAI — 4周年イベントの終了を反映、登録時10,000クレジット（公式）を追加
+[変更] Kling画像 — 公式の表で、無料アカウントは月間クレジットなし、毎日のクレジットは契約者の特典と確認
+[変更] Kling動画 — 公式の表で、無料アカウントは月間クレジットなし、毎日のクレジットは契約者の特典と確認
+[変更] Dreamina画像 — 登録時最大152クレジット・毎日の無料クレジットを公式に確認、モデルをSeedream 5.5に更新
+[変更] Dreamina動画 — 公式の案内を更新（登録最大152クレジット、モデルSeedance 2.6）、無料動画が使えるかは引き続きアカウントによる
+[変更] Grok — 公式FAQで無料の範囲（チャット・音声）を確認、未ログインの質問は登録案内で止まる
+[変更] Grok Imagine — 公式FAQの無料の範囲に画像・動画はなし、有料のPlusから含まれる
+[終了] Bing Video Creator — 動画生成のアドレスがすべて画像生成ツールに転送され、紹介ページもなくなったため終了に変更
+[変更] Bing Image Creator — ログインなしで1日5枚可能（実際に生成して確認）、モデルはMAI-Image-2.6-Flashの1つに変更
+[訂正] Perplexity — ログインなしでは回答が表示されないため、ログイン必須に訂正
+[変更] Gemini画像 — 無料アカウントでもNano Banana 3を利用可能（公式ヘルプ、満18歳以上）
+[訂正] Arenaチャット — 未ログインで質問するとログイン画面が出るため、ログイン必須に訂正
+[変更] Vheer動画 — 全面無料になったが、ログインが必要になり1日の上限もある
+[変更] Vheer画像 — 有料プランがなくなって全面無料に、未ログインでの生成・ダウンロードを実際に確認
+[終了] Ollama Cloud — 無料プランがなくなり、前払いの従量制のみに（10月末の変更、公式料金表で確認）
+[終了] HuggingChat — 無料アカウントの月間推論クレジットが廃止（公式文書: Free Users None）
+[変更] RaoMusic — 毎日無料2曲（クレジット不要・商用利用可）と月50クレジットを公式ページで確認
+[変更] Monica — 無料の上限1日40回（基本モデル）を公式に確認、モデルを更新
+[変更] K-EXAONE API — 公式文書で無料提供を確認、名称がK-EXAONEに変更
+[変更] Agnes AIテキスト — 公式Free APIの案内を確認、モデルをAgnes 3.0 Flashに更新
+[変更] Agnes AI画像 — 公式Free APIの案内を確認、モデルをAgnes Image 2.5 Flashに更新
+[変更] Agnes AI動画 — 公式Free APIの案内を確認、モデルをAgnes Video 2.5 Flashに更新
+[変更] OpenCode — 無料モデルの一覧を更新（DeepSeek V4.1 Flash・Hy4 flash・MiMo-V2.6-Flashなど12種）
+[変更] Craiyon — 公式ページで、アカウントなしで無料・透かし・出典表記の条件を確認
+[変更] PixVerse — 公式料金表で毎日30・登録60クレジット、540p、透かしを確認（信頼度を引き上げ）
+[変更] Magic Hour — 登録300クレジット + 毎日の受け取り100クレジット（回数上限あり）を公式に確認
+[訂正] LuvVoice — 無料は月1万文字に統一、無料プランでも商用利用可（公式料金表）
+[変更] Copilot Audio Expressions — ログイン画面が先に表示されるようになり、ログイン必須に変更
+[変更] Microsoft Copilot — 未ログインの最初の画面がログイン案内に変わったため、ログイン必須に変更、公式の出典を追加
+[変更] Pollinations — なくなった出典を差し替え、無料クレジットで使えるモデルの一覧を更新
+[訂正] なくなった出典を整理 — SeaArt・Hailuo・Pollinations・Qoder・Bing Video Creatorの消えた公式アドレスを差し替え、または削除
+[点検] 15項目を再確認（Runway image・Runway video・Udio・Microsoft Copilot image・MakerWorld MakerLab (Image to 3D) 3d・Tad AI music・HIX AI (HIX Chat) chat・Vozo voice・Leonardo.Ai image・Leonardo.Ai video・EaseMate AI video・OpenAI Codex code・wrtn chat・Poe chat・Kimi chat）— 公式ページをブラウザで直接開いて確認
+[新規] Free.ai画像 — ログインなしで1日6,000トークン → 画像約6枚、無料アカウントは1日30,000トークン → 約30枚（1枚1,000トークン）
+[新規] Bria — 無料プラン100回（1回限り）→ Fibo画像生成約100枚、カード登録なし
+[新規] Free.aiチャット — ログインなしで1日6,000トークン、無料アカウントは1日30,000トークン → Qwen4 35Bの回答約15〜60回
+[新規] Free.ai音楽 — ログインなしで1日6,000トークン → 約1曲、無料アカウントは1日30,000トークン → 約6曲（1曲約5,000トークン）
+[新規] Free.ai音声 — ログインなしで1日6,000トークン → 約1,100文字、無料アカウントは1日30,000トークン → 1,000文字の音声約5件
+[新規] SEA-LION — Googleログインだけで無料体験APIキー1個 → SEA-LION v5を1分あたり10回呼び出し
+[新規] Typhoon — タイ語特化AIをWebとAPIで無料利用 → Typhoon 2.5は1分あたり200回、文書読み取り（OCR）は1分あたり20回
+[新規] CLōD — 無料API 1日50リクエスト・20万トークン
+[新規] Public AI（Apertus）— ログインなしでスイスの公開モデルApertus 8Bとチャット
+[イベント] Google Vids — 2027年1月31日まで無料AI動画が最大25本（通常は月4本）
+[変更] DeepSeek — Web・アプリのモデルがV4.1-Flashの新バージョン（12月14日）に更新されたことを公式の変更履歴で確認
+[訂正] Free.ai画像 — 1枚1,000トークンはStable Diffusion XLのみ。FLUX.2 Klein約5,000トークンなど、モデルごとのトークンを反映
+[訂正] Free.aiチャット — 1メッセージ約100トークンを基準に、ログインなしで約60回、無料アカウントで約300回に訂正
+[訂正] Free.ai音楽 — ログインなしではACE-Stepの1分の曲まで、MiniMax-Music3を追加
+[訂正] Free.ai音声 — 韓国語の声4種類を確認
+[訂正] CLōD — 上限を超えるリクエストの課金について公式ページ同士で案内が異なる点と、画像・動画の無料案内を追加
+[新規] trellis2.com — 無料は埋め込みのHugging Faceデモのみ → 画像から3D（GPU割り当ての範囲）、サイト独自の生成は有料
+[新規] LiveBridge（라이브브릿지） — 初回ログインから24時間無料 + 広告1本ごとに20分 → 動画の音声を翻訳字幕に（Android）
+[新規] Ghost Mannequin Tool — 登録時1回、画像3枚 → 服の写真をマネキンなしの商品写真に（透かしなし）
+[新規] H3Img — 登録時1回、3クレジット → MiniMax H3 Imageの2K画像最大3枚（30日以内に使用）
+[新規] Stivio — 登録時1回、10クレジット → 写真から5秒動画1本（画面中央に透かし）
+[新規] Saypix — ログインなしで1回 + Google登録時1回5クレジット → Nano Banana 2.1の写真編集約6回
+[新規] Zapmatte — ログインなしで最初の10秒 + Google登録時1回約20秒 → 動画の緑・青の背景を除去
+[新規] Voiceslab — 無料で月3,000文字 + 自分の声の複製1つ → MP3で保存（カード不要）
+[新規] Adun — 登録時1回、メッセージ4件 → AI家庭教師と短い学習（カード不要）
+[新規] T-Shirt Design AI — 登録時1回、2クレジット → Tシャツの図案1点 + 印刷用PNG 1点（カード不要）
+[新規] Portrait to Skin — ログインなしで無料 → 顔写真からMinecraft Java版のスキンPNGを作成
+[変更] Claude 無料 — 12月21日公開の Sonnet 5.6 が無料プランの標準モデルに（Opus 5.6 は有料、年末の使用量2倍キャンペーンは有料購読者のみ）
+[変更] Claude 無料プランのコーディング — 標準モデルが Sonnet 5.6 に変更
+[変更] DeepSeek — ウェブ・アプリに任意の従量課金を導入する計画との報道（公式発表前）、無料利用はそのまま
+[点検] 11件を追加で再確認（Krea・Kiro・Hume・ImagineArt・Flow Music・OpenCode・Media.io・Hugging Face Spaces 4件）。Gemini・Hunyuan3D・Google 検索画像・Dream Track・HappyShrimp は公式ページを開けず、検索でも数値を確認できなかったためそのままにしました</description></item>
+<item><title>2026-12-22の更新 — 新規なし、18項目を再確認（イベント5件を含む）、HIXの補充周期を補足。米・中・韓・日で検索約55回、公式ページの直接閲覧はネットワーク制限により不可</title><link>https://free-ai.today/ja/updates/#d2026-12-22</link><guid isPermaLink="false">update-ja/2026-12-22</guid><pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate><description>[変更] HIX AI — 無料20クレジットは毎月補充と報告（第三者レビューによる）と補足
+[点検] 18項目を再確認（Musicful・Freebuff・MyEdit・Bing Video Creator・FLORA・Gemini音楽・Groq・Hailuo・HeyGen・Hi3D・HIX・OpenRouter・PixAI + イベント5種 ChatGPTカカオ・Qoder・CodeBuddy・Media.io・OpenCode）— 検索スニペット・公式文書の要約に基づく、その他の変更なし</description></item>
+<item><title>2026-12-21の更新 — 新規2件（登録時1回が2件: RaoMusic・Freebeat）、10項目を再確認。米・中・韓・日で検索約55回、公式ページの直接閲覧はネットワーク制限により不可</title><link>https://free-ai.today/ja/updates/#d2026-12-21</link><guid isPermaLink="false">update-ja/2026-12-21</guid><pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate><description>[新規] RaoMusic — 登録時1回50クレジット（約2曲）、信頼度は低い
+[新規] Freebeat — 登録時1回500クレジット、音楽ベースの動画（10秒・720p・透かしあり・非商用）
+[点検] 10項目を再確認（Google Jules・Stitch・Flow画像・AI Studioチャット/コード/音声・Grok・Civitai・Media.io画像・OpenCode）— 検索スニペット・公式文書の要約に基づく、変更なし</description></item>
+<item><title>2026-12-20の更新 — 新規・変更なし、14項目を再確認（プロモーションイベント3件を含む）。米・中・韓・日で検索約35回、公式ページの直接閲覧はネットワーク制限により不可</title><link>https://free-ai.today/ja/updates/#d2026-12-20</link><guid isPermaLink="false">update-ja/2026-12-20</guid><pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate><description>[点検] 14項目を再確認（Gamma・Geminiアプリ画像・Sorceress・tts.ai・Tencent Yuanbao画像・Perso・Gemini Notebook 2種・Genspark・GitHub Copilot・Copilot画像・CodeBuddy・OpenCode・Media.io）— 検索スニペット・公式文書の要約に基づく、変更なし</description></item>
+<item><title>2026-12-19の更新 — 新規なし、訂正1件（Fish Audio APIの無料終了日の経過を表記）、14項目を再確認。米・中・韓・日で検索約45回</title><link>https://free-ai.today/ja/updates/#d2026-12-19</link><guid isPermaLink="false">update-ja/2026-12-19</guid><pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate><description>[訂正] Fish Audio — API無料モデルs2.1-pro-freeの告知された終了日（11/30）が過ぎたため見出しを訂正、延長の有無は未確認（信頼度を引き下げ）
+[点検] 14項目を再確認（Duck.ai・Dzine画像/動画・Antigravity・Dreamina画像・Qoder・Media.io・CodeBuddy・OpenCode・EaseMate・Bandicam画像/動画・Copilot Audio・Devin Desktop）</description></item>
+<item><title>2026-12-18の更新 — 変更2件（Google FlowのVeo 3.1 Fast・Quality終了を反映、Zooの無料クレジットを訂正）、新規なし、10項目を再確認。米・中・韓・日で検索約50回</title><link>https://free-ai.today/ja/updates/#d2026-12-18</link><guid isPermaLink="false">update-ja/2026-12-18</guid><pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate><description>[変更] Google Flow — 12/5にVeo 3.1 Fast・Quality・Omni Flash 1.1が終了、無料の1日50クレジットでVeo 3.1 Lite（720p、10クレジット）・Omni Flash 1.2を利用
+[訂正] Zoo — 無料枠を月約$10相当のZookeeperクレジットに訂正
+[点検] 10項目を再確認（Claude・ChatGPT画像・Cursor・DeepSeek・Lovart・Clipchamp・ZCode・Sunoなど）。公式ページへの直接アクセスができず、検索スニペット・記事に基づく</description></item>
+<item><title>2026-12-11の更新 — 新規なし、変更1件（Vozoの信頼度を引き下げ）、11項目を再確認 — 外部サイトに直接アクセスできず検索スニペットに基づく。米・中・韓・日で検索約55回</title><link>https://free-ai.today/ja/updates/#d2026-12-11</link><guid isPermaLink="false">update-ja/2026-12-11</guid><pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate><description>[変更] Vozo — 公式文書に、WebのAI吹き替え・リップシンクは上位プランが必要との文言があり、無料20ポイントで実際に生成できるかの情報が食い違うため、信頼度を引き下げ
+[点検] 11項目を再確認（Clipdrop・Bing Image Creator・CLOVA Dubbing・MiniMax Code・K-EXAONE・Arenaチャット/画像・OpenCode・Qoder・カカオChatGPT・Vozo）— 数値の変更なし。Musicful・Perso・Tencent Yuanbao・Bandicam AI 2種・ChatGPT Images・Claudeは数値を確認できず、確認日を据え置き</description></item>
+<item><title>2026-12-10の更新 — 新規・変更なし、7項目を再確認 — 外部サイトに直接アクセスできず検索スニペットに基づく。米・中・韓・日で検索約48回</title><link>https://free-ai.today/ja/updates/#d2026-12-10</link><guid isPermaLink="false">update-ja/2026-12-10</guid><pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate><description>[点検] 7項目を再確認（Arena Video・Google Vids・Claude・Venice・Vmake・Tunee・VOICEVOX）— 変更なし。Musicful・Perso・MiniMax Code・Tencent Yuanbao・Vozo・Bandicam AI 2種・ChatGPT Imagesとイベント項目（カカオChatGPT・OpenCode・Qoder・CodeBuddy・Media.io）は数値を確認できず、確認日を据え置き</description></item>
+<item><title>2026-12-09の更新 — 新規なし、終了1件（Ideogramの新規登録無料クレジット廃止）、12項目を再確認 — 外部サイトに直接アクセスできず検索スニペットに基づく。米・中・韓・日で検索約50回</title><link>https://free-ai.today/ja/updates/#d2026-12-09</link><guid isPermaLink="false">update-ja/2026-12-09</guid><pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate><description>[終了] Ideogram — 2026-11-26から新規登録アカウントは無料クレジットなし（既存の無料アカウントのみ週30クレジットを維持）
+[点検] 12項目を再確認（Soundful・Soundverse・Stable Audio・Tensor.Art・Agnes 3種・ttsMP3・Craiyon・VocalRemover・CodeBuddy・Media.io）— 変更なし。Musicful・Perso・MiniMax Code・Tencent Yuanbao・Google Vids・Qoder・OpenCodeとカカオChatGPTのイベントは数値を確認できず、確認日を据え置き</description></item>
+<item><title>2026-12-08の更新 — 新規なし、変更1件（Ollamaの無料が続くか不確実と表記）、10項目を再確認 — 外部サイトに直接アクセスできず検索スニペットに基づく。米・中・韓・日で検索44回</title><link>https://free-ai.today/ja/updates/#d2026-12-08</link><guid isPermaLink="false">update-ja/2026-12-08</guid><pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate><description>[変更] Ollama Cloud — 10月末に登録時のスタータークレジットがなくなったとの第三者による報道があり、信頼度を引き下げて要確認と表記
+[点検] 10項目を再確認（Noiz・音読さん・PicLumen・Pippit・Reve・Rovo Dev・Runway 2種・wrtn・Ollama）— 上記の変更以外はそのまま。Musicful・Perso・Craiyon・Google Vids・MiniMax Codeとイベント5件は数値を確認できず、確認日を据え置き</description></item>
+<item><title>2026-12-07の更新 — 新規1件（Tad AI音楽）、変更2件 — Inceptionの現行モデルを訂正・MakerWorldの体験2回を確定、21項目を再確認。米・中・韓・日で検索53回、外部サイトに直接アクセスできず検索スニペットに基づく</title><link>https://free-ai.today/ja/updates/#d2026-12-07</link><guid isPermaLink="false">update-ja/2026-12-07</guid><pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate><description>[新規] Tad AI — 無料プラン月21クレジット（最大2曲）を追加、商用利用は公式と第三者の表記が食い違う
+[変更] Inception — 1億トークン無料はそのまま、Mercury 2・2.5は新規ユーザー利用不可・Mercury 3が現行モデルと訂正
+[変更] MakerWorld MakerLab — Image to 3Dはアカウントあたり無料体験2回と数値を確定
+[点検] 21項目を再確認（Lumo・Kilo Code・Loudly・LTX Studio 2種・Canva 2種・Magic Hour・Manus・Neural4D・ChatGPT for Kakao・CodeBuddy・Qoder・Media.io・OpenCode・Suno・ElevenLabs 3種など）— 上記の変更以外はそのまま。Musicful・Perso・wrtnは数値を確認できず、確認日を据え置き</description></item>
+<item><title>2026-12-06の更新 — 新規なし、14項目を再確認 — 外部サイトに直接アクセスできず検索スニペットに基づく。米・中・韓・日で検索31回</title><link>https://free-ai.today/ja/updates/#d2026-12-06</link><guid isPermaLink="false">update-ja/2026-12-06</guid><pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate><description>[点検] 14項目を再確認（Kling画像・動画・Wan・Coverr・Creatify・DeeVid・EaseMate・Moescape・Emergent・Genra・BandLab SongStarter・Z.ai・OpenCode・Media.io）— 変更なし</description></item>
+<item><title>2026-12-05の更新 — 新規なし、12項目を再確認 — 外部サイトに直接アクセスできず検索スニペットに基づく。米・中・韓・日で検索31回</title><link>https://free-ai.today/ja/updates/#d2026-12-05</link><guid isPermaLink="false">update-ja/2026-12-05</guid><pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate><description>[点検] 12項目を再確認（Vrew 2種・Base44・Bolt.new・Cartesia・ChatGPT・Cohere・ChatGPT for Kakao・CodeBuddy・Media.io・Qoder・OpenCode）— 変更なし</description></item>
+<item><title>2026-12-04の更新 — 新規なし、14項目を再確認 — AI Studiosの無料クレジット表記の食い違いを注記。米・中・韓・日で検索30回以上、外部サイトに直接アクセスできず検索スニペットに基づく</title><link>https://free-ai.today/ja/updates/#d2026-12-04</link><guid isPermaLink="false">update-ja/2026-12-04</guid><pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate><description>[変更] AI Studios — 公式ヘルプは登録時12クレジット・透かしありと案内しており、料金ページ（16クレジット）と食い違う点を注記
+[点検] 14項目を再確認（Vheer 2種・WaveSpeed・YouTube Shorts・AI Studios・AI21・AI Horde・AIVA・Atoms + イベント5件: カカオトークChatGPT・CodeBuddy・Media.io・OpenCode・Qoder）— AI Studios以外は変更なし</description></item>
+<item><title>2026-12-03の更新 — 新規なし、14項目を再確認 — Qoderの後続ステルスモデル（HungerG）イベントの終了を注記。米・中・韓・日で検索30回以上、外部サイトに直接アクセスできず検索スニペットに基づく</title><link>https://free-ai.today/ja/updates/#d2026-12-03</link><guid isPermaLink="false">update-ja/2026-12-03</guid><pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate><description>[変更] Qoder — 後続ステルスモデルHungerGの無料イベント（11/23〜11/30）の終了を注記、Qoduckが続いているかは未確認
+[点検] 14項目を再確認（Typecast・v0・Venice・Viggle・Pixelbin・3D AI Studio・Firefly 2種・Vidu + イベント5件: OpenCode・Qoder・カカオトークChatGPT・CodeBuddy・Media.io）— Qoder以外は変更なし</description></item>
+<item><title>2026-12-02の更新 — 新規なし、13項目を再確認 — Media.ioの透かし表記の食い違いを注記。米・中・韓・日で検索35回以上、外部サイトに直接アクセスできず検索スニペットに基づく</title><link>https://free-ai.today/ja/updates/#d2026-12-02</link><guid isPermaLink="false">update-ja/2026-12-02</guid><pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate><description>[変更] Media.io — 無料の成果物の透かしに関する表記がページごとに食い違う点を注記に追加
+[点検] 13項目を再確認（YuE2・Qwen Chat・Qwen Chat画像・Raphael・Trae・TTSMaker・Udio・Genspark・SeaArt画像/動画・Upscayl・カカオトークChatGPT・CodeBuddy）— Media.io以外は変更なし</description></item>
+<item><title>2026-12-01の更新 — Recraftの無料枠を訂正（1日30クレジット）、13項目を再確認 — 米・中・韓・日で検索40回余り、外部サイトに直接アクセスできず検索スニペットに基づく</title><link>https://free-ai.today/ja/updates/#d2026-12-01</link><guid isPermaLink="false">update-ja/2026-12-01</guid><pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate><description>[変更] Recraft — 公式文書に基づき、無料アカウントは1日30クレジットに訂正（従来の「スタイルごとに1日3回」の表記は公式に確認できず）
+[点検] 13項目を再確認（Qwen Chat動画・remove.bg・Replit・Rodin・TopMediai・Tripo・Treblo + イベント5件: CodeBuddy・カカオトークChatGPT・Media.io・OpenCode・Qoder）— Recraft以外は変更なし</description></item>
+<item><title>2026-11-30の更新 — 新規・変更なし、17項目を再確認 — 米・中・韓・日で検索50回余り、外部サイトに直接アクセスできず検索スニペットに基づく</title><link>https://free-ai.today/ja/updates/#d2026-11-30</link><guid isPermaLink="false">update-ja/2026-11-30</guid><pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate><description>[点検] 17項目を再確認（Meta SAM 3D・Meta Vibes・CapCut Seedance・Meta Muse・OpenAI.fm・Perchance・Perplexity・PixVerse・Playground・Poe・Pollinations・Pollo AI + イベント5件: CodeBuddy・カカオトークChatGPT・Media.io・OpenCode・Qoder）— 変更なし</description></item>
+<item><title>2026-11-29の更新 — 新規・変更なし、14項目を再確認 — 米・中・韓・日で検索40回余り、外部サイトに直接アクセスできず検索スニペットに基づく</title><link>https://free-ai.today/ja/updates/#d2026-11-29</link><guid isPermaLink="false">update-ja/2026-11-29</guid><pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate><description>[点検] 14項目を再確認（Felo画像・Mistral Vibe・Monica・Mubert・Mureka・MusicGPT・Napkin・NightCafe・OpenAI Codex + イベント5件: CodeBuddy・カカオトークChatGPT・Media.io・OpenCode・Qoder）— 変更なし</description></item>
+<item><title>2026-11-28の更新 — 新規・変更なし、15項目を再確認 — 米・中・韓・日で検索40回余り、外部サイトに直接アクセスできず検索スニペットに基づく</title><link>https://free-ai.today/ja/updates/#d2026-11-28</link><guid isPermaLink="false">update-ja/2026-11-28</guid><pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate><description>[点検] 15項目を再確認（Stable Audio 3 HF・Krea 3D・Meta AIチャット/画像・Mistral Vibe・Copilot・LuvVoice・MiniMax Audio音楽/音声・Lovart動画 + イベント5件: CodeBuddy・カカオトークChatGPT・Media.io・OpenCode・Qoder）— 変更なし</description></item>
+<item><title>2026-11-27の更新 — 新規・変更なし、13項目を再確認 — 米・中・韓・日で検索50回余り、外部サイトに直接アクセスできず検索スニペットに基づく</title><link>https://free-ai.today/ja/updates/#d2026-11-27</link><guid isPermaLink="false">update-ja/2026-11-27</guid><pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate><description>[点検] 13項目を再確認（Google Flow・Meshy・Lovable・Leonardo画像/動画・Marble・Magnific・MiniMax Music 3 HF・Grok Imagine・Qoder・OpenCode・Media.io・カカオトークChatGPTプロモーション）— 変更なし</description></item>
+<item><title>2026-11-26の更新 — 新規なし、3項目の内容を補足（Google検索のNano Banana 2.1・HappyShrimpの登録クレジット失効・Kiroの体験）+ 14項目を再確認 — 米・中・韓・日で検索50回余り、外部サイトに直接アクセスできず検索スニペットに基づく</title><link>https://free-ai.today/ja/updates/#d2026-11-26</link><guid isPermaLink="false">update-ja/2026-11-26</guid><pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate><description>[変更] Google検索AIモード — Nano Banana 2.1適用の報道を反映（無料の上限の数値は非公開、従来の25枚を維持）
+[変更] HappyShrimp — 新規登録クレジットが24時間後に失効するという規約の報告を追加、信頼度を引き下げ
+[変更] Kiro — 11/1から、初めて有料に切り替えるときに500体験クレジットとの報告を追加
+[点検] 14項目を再確認（Krea画像・Qwen-Image・Qwen3-TTS・ACE-Step・YouTube Dream Track・HF Spaces・CodeBuddy・Qoder・OpenCode・Media.io・カカオトークChatGPTプロモーションなど）— 変更なし</description></item>
+<item><title>2026-11-25の更新 — 新規・変更なし、7項目を再確認 — 米・中・韓・日で検索50回余り、外部サイトに直接アクセスできず検索スニペットに基づく</title><link>https://free-ai.today/ja/updates/#d2026-11-25</link><guid isPermaLink="false">update-ja/2026-11-25</guid><pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate><description>[点検] 7項目を再確認（HuggingChat・ChatGPT for Kakaoプロモーション・Media.io・CodeBuddy・Kimi・Hugging Face Spaces 3D・動画）— 変更なし</description></item>
+<item><title>2026-11-24の更新 — 新規なし、Ideogramの無料枠を訂正（週30クレジット・Google/Apple登録のみ）+ 12項目を再確認 — 米・中・韓・日で検索40回余り、外部サイトに直接アクセスできず検索スニペットに基づく</title><link>https://free-ai.today/ja/updates/#d2026-11-24</link><guid isPermaLink="false">update-ja/2026-11-24</guid><pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate><description>[変更] Ideogram — 公式ヘルプに基づき、無料は週30クレジット、Google・Appleアカウントで登録した場合のみ付与（Microsoft・メール登録は対象外）に訂正（従来の「週10スロークレジット」の表記を修正）
+[変更] Qoder — 無料のQoduckイベント: 11/11にQwen4-Max-Previewと判明したとの報道、期間限定のクレジット割引の報告を反映（終了日は引き続き未告知）
+[変更] HuggingChat — 10/15に無料の月間クレジットが廃止されたとの報告（第三者、未確認）について注意書きを追加、信頼度を引き下げ
+[点検] 12項目を再確認（Gemini無料のFlash-Lite制限・ImagineArt・Hume・Hunyuan 3D・Flow Music + イベントCodeBuddy・OpenCode・Media.io・ChatGPT for Kakao — 変動なし）— Musicful・Dream Track・Perso・ACE-Step・HappyShrimp・YuE2・Qwen-Image・Google検索のNano Bananaは根拠不足のため更新せず</description></item>
+<item><title>2026-11-23の更新 — 新規なし、HeyGenの無料クォータの表記を訂正 + 14項目を再確認 — 米・中・韓・日で検索50回余り、外部サイトに直接アクセスできず検索スニペットに基づく</title><link>https://free-ai.today/ja/updates/#d2026-11-23</link><guid isPermaLink="false">update-ja/2026-11-23</guid><pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate><description>[変更] HeyGen — 公式ヘルプに基づき、無料は地域によって月1〜3本の動画（クレジット制ではない）と表記を訂正
+[点検] 14項目を再確認（Groq・OpenRouter・HIX・Hi3D・Hailuo・PixAI・AI Studioコード/音声 + イベントQoder・CodeBuddy・OpenCode・Media.io・ChatGPT for Kakao — 変動なし、イベントの終了日は引き続き未告知）— Musicful・Dream Track・Perso・ACE-Step・Flow Music・Happyshrimpは根拠不足のため更新せず</description></item>
+<item><title>2026-11-22の更新 — 新規なし、Bing Video Creatorの無料枠の表記を訂正 + 14項目を再確認 — 米・中・韓・日で検索50回余り、外部サイトに直接アクセスできず検索スニペットに基づく</title><link>https://free-ai.today/ja/updates/#d2026-11-22</link><guid isPermaLink="false">update-ja/2026-11-22</guid><pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate><description>[変更] Bing Video Creator — Microsoftの公式紹介に基づき、標準速度は無料、高速生成はRewardsポイント（ときどき無料クレジット）と表記を訂正、「高速10回無料」の文言を削除。Sora 2終了の影響で、実際に動作するかは引き続き未確認
+[点検] 14項目を再確認（Flow画像・Jules・Stitch・FLORA・Civitai・AI Studioチャット・Grok・Gemini音楽 + イベントQoder Qoduck・CodeBuddy・OpenCode・Media.io・ChatGPT for Kakao — 変動なし、イベントの終了日は引き続き未告知）— Musicful・Dream Track・Perso・PixAI・AI Studioコード/音声は根拠不足のため更新せず</description></item>
+<item><title>2026-11-21の更新 — 新規なし、Copilot Freeのチャット上限の表記を訂正 + 10項目を再確認 — 米・中・韓・日で検索50回余り、外部サイトに直接アクセスできず検索スニペットに基づく</title><link>https://free-ai.today/ja/updates/#d2026-11-21</link><guid isPermaLink="false">update-ja/2026-11-21</guid><pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate><description>[変更] GitHub Copilot Free — 料金プランページから「チャット50回」の表記がなくなり、「制限付きのチャット・エージェント利用（AIクレジット）」とのみ表記、自動補完の月2,000回は維持
+[点検] 10項目を再確認（Gemini Notebookチャット・音声、Genspark、Copilot画像 + イベントQoder Qoduck・CodeBuddy・OpenCode・ChatGPT for Kakao・Media.io — 変動なし、イベントの終了日は引き続き未告知）— Musicful・Dream Track・Perso・Civitai・PixAI・Gemini音楽・AI Studio 3種・Flow画像は根拠不足のため更新せず</description></item>
+</channel></rss>

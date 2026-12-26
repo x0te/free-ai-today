@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+<title>今日免费 AI</title><link>https://free-ai.today/zh/</link><description>每天搜集整理当下可以免费使用的生成式 AI。</description><language>zh-Hans</language>
+<item><title>2026-12-26 更新 — 反映 Replit、Meta Muse 变动，更正 Playground 高级模型次数；重新确认 11 个条目</title><link>https://free-ai.today/zh/updates/#d2026-12-26</link><guid isPermaLink="false">update-zh/2026-12-26</guid><pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate><description>[结束] Replit——自 2026-11 起 Starter 方案不再向新注册用户提供（新用户只有需支付方式的 3 天 Core 试用）
+[变更] Meta Muse——2026-12-10 在韩国上线，核心功能免费（韩国账号免费额度未确认）
+[更正] Playground——依据官方价目表，免费高级模型额度由每月 3 次更正为 6 次
+[核查] 重新确认 11 个条目（MiniMax Audio、Felo、Perchance、Qwen Chat、Recraft、Rodin、OpenAI.fm 等）——其余无变化。无法访问官方页面，依据搜索摘要：Felo（有报道称新用户限时每日 200 点）、MiniMax Audio（每月 1 万点来自第三方资料）、Perchance、Qwen Chat。因无法确认而保持原样：Meta AI、Pollo AI、Meta SAM 3D、Meta Vibes</description></item>
+<item><title>2026-12-25 更新 — 通过官方来源检查和搜索重新核实 12 个条目。反映 OpenCode 免费模型 Hy4 → Hy4.1 flash 的更换，并备注 CapCut 价格页面文字。未确认到新的免费服务或额度变更</title><link>https://free-ai.today/zh/updates/#d2026-12-25</link><guid isPermaLink="false">update-zh/2026-12-25</guid><pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate><description>[变更] OpenCode — 免费模型 Hy4 flash 更换为 Hy4.1 flash
+[变更] CapCut — 备注官方价格页面 Free 方案中 Seedance 2.5 每月最多 100 秒的标注（所属方案不确定，可信度维持为低）
+[核查] 重新核实 12 个条目（Magnific、Mistral Vibe、Mubert、Mureka、MusicGPT、Napkin、NightCafe、Media.io、Google Vids 等）— 此外无变更。无法核实官方页面，依据搜索摘要：Felo（已确认提供每日积分，数值未确认）、MiniMax Audio（官方条款仅写明免费每日积分，每月 10,000 积分来自第三方资料）</description></item>
+<item><title>2026-12-24 更新 — 根据官方来源检查结果和搜索重新核实 14 个条目。未确认到新的免费服务或额度变更</title><link>https://free-ai.today/zh/updates/#d2026-12-24</link><guid isPermaLink="false">update-zh/2026-12-24</guid><pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate><description>[核查] 重新核实 14 个条目（Gemini、Google 搜索图片、Google Vids、Lovable、Meshy、Krea 3D、Lovart 等）— 无变更</description></item>
+<item><title>2026-12-23 更新 — 用浏览器直接打开官方页面，重新核实 48 个条目。反映 Ollama Cloud、HuggingChat、Bing Video Creator 免费结束，Gemini 应用免费 Nano Banana 3，Bing 图像无需登录每天 5 张。从多个国家的社区和官方页面新增 17 个条目。反映 Reve、remove.bg、Soundful、AI21、Jules 免费结束以及 Marble 即将结束。通过各国来源调查新增 Free.ai、Bria、SEA-LION、Typhoon、CLōD、Public AI，并反映 Google Vids 免费视频 25 个的活动</title><link>https://free-ai.today/zh/updates/#d2026-12-23</link><guid isPermaLink="false">update-zh/2026-12-23</guid><pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate><description>[新增] Cloudflare Workers AI — 免费 API 每天 10,000 神经元 → gpt-oss-20b 输出约 36 万 token
+[新增] Cloudflare Workers AI（图像）— 免费 API 每天 10,000 神经元 → FLUX.1 Schnell 1024×1024 约 170 张（按 4 步计算）
+[新增] NVIDIA Build（NIM API）— 用免费端点调用 Nemotron 3 Ultra、Kimi K3.1 Pro（据报告每分钟约 40 次请求）
+[新增] Liner — 免费每月 100 积分 + 高级搜索不限量，文件每天 1 个（有广告）
+[新增] Dezgo — 无需登录免费 → SD 1.5 系列 512px 图像（次数上限未公开）
+[新增] Kittl — 注册时一次性 100 代币 → 约 10~20 张图像（800px，个人用途）
+[新增] Kavel（视频）— 注册 20 积分 + 签到每周 100 积分 → MiniMax H3 Fast 4 秒 480p 约 2 个 + 每周 10 个
+[新增] Kavel（图像）— 注册 20 积分 + 签到每周 100 积分 → 图像约 4 张 + 每周 20 张
+[新增] AI Video Maker — 登录后可免费制作 MiniMax H3 Fast 5 秒 480p 视频（有水印，次数上限未公开）
+[新增] WaveSpeed 本地视频生成器 — 无需登录、不限量 → 用自己电脑的显卡制作 2~5 秒视频（最大 832×480，无声音）
+[新增] Fliki — 免费每月 3 积分 → 720p 视频约 3 分钟或语音最长 12 分钟（有水印）
+[新增] Rime — 每月 $50 免费用量 → Coda v2 语音约 1,000 分钟或 Mist v3 约 1,600 分钟（无韩语）
+[新增] Inworld — 免费 On-Demand 账号 → 语音合成最长 70 分钟 + 5 个自定义语音，可商用
+[新增] Deepgram — 注册时一次性 $200 积分（不过期）→ Nova-3 转写约 43,000 分钟，也可语音合成（无韩语语音）
+[新增] Stability AI API（Stable Audio）— 注册时一次性 25 积分 → Stable Audio 3.0 最长 6 分钟的歌曲 3 首
+[新增] Softr — 免费每月 5 AI 积分 → 用 AI 制作业务应用初稿，之后以无代码方式继续编辑
+[新增] PrintPal — 免费每月 10 次 → 生成 3D 打印用模型，下载 STL、OBJ（非商用）
+[结束] Jules — 改为只读，免费任务结束，服务将于 2026 年 12 月 31 日终止
+[变更] World Labs Marble — 公告将于 2027 年 1 月 8 日终止，已停止新账号注册
+[结束] Soundful — Soundful Studio 停止向公众开放，免费结束
+[变更] Rovo Dev — 公告将终止独立产品（终止日期未定，至少提前 60 天通知）
+[结束] AI21 Studio — 注册页面已消失，按 $10 免费体验结束处理
+[变更] ChatGPT for Kakao — 青年 Plus 2 个月免费活动页面已消失，删除活动标注
+[结束] Reve — 后来才确认图像生成服务已于 2026 年 9 月 27 日终止，现予反映
+[更正] Raphael AI — 将“无需登录、不限量”更正为“未登录仅限每日免费额度”
+[更正] Kimi — 将在韩国使用的网址更正为 kimi.ai（韩语、+82、Google 登录）
+[更正] Tencent Yuanbao — 写明登录方式只有微信、+86 手机号和 QQ
+[结束] remove.bg — 2026 年 12 月 1 日迁移至 Canva，免费背景移除结束
+[变更] Cursor — 更名为 Grok Build，价格方案并入 Grok 订阅
+[变更] CodeBuddy — 更名为 WorkBuddy Code，对话奖励 30 积分改为每日签到 25 积分
+[变更] Tencent HY 3D — 新网址 hy3d.tencent.ai，草图和拓扑功能并入 3D Studio
+[更正] ACE-Step 1.5 — Space 网址迁移至 ACE-Music/Ace-Step-v1.5，已更新
+[变更] Vidu — 反映价格方案调整：新增 Vidu Q4（免费版也是 540p 每秒 2 积分），Off-Peak 从 Premium 起
+[变更] Fish Audio — 在官方文档中确认免费 API 延续到新推荐模型 S3 Pro（s3-pro-free）
+[变更] Qoder — 确认每天 100 积分自 11/19 起不含免费方案（仅 Pro 体验和付费），Qoduck 活动结束
+[变更] PixAI — 反映 4 周年活动结束，新增注册送 10,000 积分（官方）
+[变更] Kling 图像 — 在官方表格中确认免费账号没有每月积分，每日积分为订阅者福利
+[变更] Kling 视频 — 在官方表格中确认免费账号没有每月积分，每日积分为订阅者福利
+[变更] Dreamina 图像 — 官方确认注册最多送 152 积分和每日免费积分，模型更新为 Seedream 5.5
+[变更] Dreamina 视频 — 更新官方说明（注册最多 152 积分，模型 Seedance 2.6），能否免费制作视频仍因账号而异
+[变更] Grok — 通过官方 FAQ 确认免费范围（聊天、语音），未登录提问会被注册提示拦住
+[变更] Grok Imagine — 官方 FAQ 的免费范围不含图像和视频，从付费 Plus 起包含
+[结束] Bing Video Creator — 视频生成网址全部跳转到图像生成器，介绍页面也已消失，改为已结束
+[变更] Bing Image Creator — 无需登录每天可做 5 张（亲自生成确认），模型改为仅 MAI-Image-2.6-Flash 一种
+[更正] Perplexity — 不登录不会显示回答，更正为需要登录
+[变更] Gemini 图像 — 免费账号也可使用 Nano Banana 3（官方帮助文档，年满 18 岁）
+[更正] Arena 聊天 — 未登录提问会弹出登录窗口，更正为需要登录
+[变更] Vheer 视频 — 虽改为全面免费，但现在需要登录且有每日上限
+[变更] Vheer 图像 — 取消付费方案，全面免费，亲自确认未登录也可生成和下载
+[结束] Ollama Cloud — 免费方案已取消，只剩预付按量计费（10 月底变更，已核实官方价目表）
+[结束] HuggingChat — 免费账号的每月推理积分已取消（官方文档：Free Users None）
+[变更] RaoMusic — 在官方页面确认每天免费 2 首（无需积分、可商用）和每月 50 积分
+[变更] Monica — 官方确认免费额度为每天 40 次（基础模型），并更新模型
+[变更] K-EXAONE API — 在官方文档中确认免费提供，名称改为 K-EXAONE
+[变更] Agnes AI 文本 — 确认官方 Free API 说明，模型更新为 Agnes 3.0 Flash
+[变更] Agnes AI 图像 — 确认官方 Free API 说明，模型更新为 Agnes Image 2.5 Flash
+[变更] Agnes AI 视频 — 确认官方 Free API 说明，模型更新为 Agnes Video 2.5 Flash
+[变更] OpenCode — 更新免费模型列表（DeepSeek V4.1 Flash、Hy4 flash、MiMo-V2.6-Flash 等 12 个）
+[变更] Craiyon — 在官方页面确认无需账号即可免费使用、带水印、需注明出处的条件
+[变更] PixVerse — 通过官方价目表确认每天 30 + 注册 60 积分、540p、有水印（可信度上调）
+[变更] Magic Hour — 官方确认注册 300 积分 + 每日领取 100 积分（次数有上限）
+[更正] LuvVoice — 统一为免费每月 1 万字，免费方案也可商用（官方价目表）
+[变更] Copilot Audio Expressions — 现在先显示登录页面，改为需要登录
+[变更] Microsoft Copilot — 未登录首页改为登录提示，因此改为需要登录，并新增官方来源
+[变更] Pollinations — 替换已失效的来源，更新可用免费积分使用的模型列表
+[更正] 清理失效来源 — 替换或移除 SeaArt、Hailuo、Pollinations、Qoder、Bing Video Creator 已消失的官方网址
+[核查] 重新核实 15 个条目（Runway image、Runway video、Udio、Microsoft Copilot image、MakerWorld MakerLab（Image to 3D）3d、Tad AI music、HIX AI（HIX Chat）chat、Vozo voice、Leonardo.Ai image、Leonardo.Ai video、EaseMate AI video、OpenAI Codex code、wrtn chat、Poe chat、Kimi chat）— 用浏览器直接打开官方页面核实
+[新增] Free.ai 图像 — 无需登录每天 6,000 token → 图像约 6 张，免费账号每天 30,000 token → 约 30 张（每张 1,000 token）
+[新增] Bria — 免费方案 100 次（仅一次）→ Fibo 图像生成约 100 张，无需绑卡
+[新增] Free.ai 聊天 — 无需登录每天 6,000 token，免费账号每天 30,000 token → Qwen4 35B 回答约 15~60 次
+[新增] Free.ai 音乐 — 无需登录每天 6,000 token → 约 1 首，免费账号每天 30,000 token → 约 6 首（每首约 5,000 token）
+[新增] Free.ai 语音 — 无需登录每天 6,000 token → 约 1,100 字，免费账号每天 30,000 token → 1,000 字语音约 5 个
+[新增] SEA-LION — 只需 Google 登录即可获得 1 个免费体验 API 密钥 → 每分钟调用 SEA-LION v5 10 次
+[新增] Typhoon — 通过网页和 API 免费使用泰语专用 AI → Typhoon 2.5 每分钟 200 次，文档识别（OCR）每分钟 20 次
+[新增] CLōD — 免费 API 每天 50 次请求、20 万 token
+[新增] Public AI（Apertus）— 无需登录即可与瑞士公开模型 Apertus 8B 聊天
+[活动] Google Vids — 2027 年 1 月 31 日前免费 AI 视频最多 25 个（平时每月 4 个）
+[变更] DeepSeek — 通过官方更新记录确认网页和应用模型已更新为 V4.1-Flash 新版本（12 月 14 日）
+[更正] Free.ai 图像 — 每张 1,000 token 仅适用于 Stable Diffusion XL。反映 FLUX.2 Klein 约 5,000 token 等各模型所需 token
+[更正] Free.ai 聊天 — 按每条消息约 100 token 计算，更正为无需登录约 60 次，免费账号约 300 次
+[更正] Free.ai 音乐 — 无需登录时最长可做 ACE-Step 1 分钟歌曲，新增 MiniMax-Music3
+[更正] Free.ai 语音 — 确认有 4 种韩语声音
+[更正] CLōD — 补充说明：对超出上限的请求如何计费，官方页面之间说法不同；并新增图像、视频免费的说明
+[新增] trellis2.com — 免费的只有内嵌的 Hugging Face 演示 → 图片转 3D（以 GPU 配额为限），网站自身的生成需付费
+[新增] LiveBridge（라이브브릿지） — 首次登录后免费 24 小时 + 每看 1 个广告 20 分钟 → 把视频语音变成翻译字幕（Android）
+[新增] Ghost Mannequin Tool — 注册时一次性 3 张图片 → 把衣服照片变成没有假人的商品图（无水印）
+[新增] H3Img — 注册时一次性 3 积分 → 用 MiniMax H3 Image 生成 2K 图片最多 3 张（30 天内使用）
+[新增] Stivio — 注册时一次性 10 积分 → 用照片生成 1 个 5 秒视频（画面中央有水印）
+[新增] Saypix — 未登录 1 次 + Google 注册时一次性 5 积分 → 用 Nano Banana 2.1 编辑照片约 6 次
+[新增] Zapmatte — 未登录可处理前 10 秒 + Google 注册时一次性约 20 秒 → 去除视频的绿幕、蓝幕背景
+[新增] Voiceslab — 每月免费 3,000 字符 + 克隆自己的声音 1 个 → 下载 MP3（无需绑卡）
+[新增] Adun — 注册时一次性 4 条消息 → 与 AI 导师进行简短学习（无需绑卡）
+[新增] T-Shirt Design AI — 注册时一次性 2 积分 → T 恤图案 1 个 + 印刷用 PNG 1 个（无需绑卡）
+[新增] Portrait to Skin — 无需登录免费使用 → 用人像照片制作 Minecraft Java 版皮肤 PNG
+[变更] Claude 免费版——12 月 21 日发布的 Sonnet 5.6 成为免费计划默认模型（Opus 5.6 为付费，年末用量翻倍活动仅限付费订阅用户）
+[变更] Claude 免费计划编程——默认模型改为 Sonnet 5.6
+[变更] DeepSeek——有报道称将在网页和 App 推出可选的按量付费（官方尚未公布），免费使用保持不变
+[核查] 另外重新确认 11 个项目（Krea、Kiro、Hume、ImagineArt、Flow Music、OpenCode、Media.io、Hugging Face Spaces 4 个）。Gemini、Hunyuan3D、Google 搜索图片、Dream Track、HappyShrimp：无法打开官方页面，搜索也无法确认数值，故保持不变</description></item>
+<item><title>2026-12-22 更新 — 无新增，重新核实 18 个条目（含 5 个活动），补充 HIX 补充周期。美中韩日搜索约 55 次，因网络限制无法直接打开官方页面</title><link>https://free-ai.today/zh/updates/#d2026-12-22</link><guid isPermaLink="false">update-zh/2026-12-22</guid><pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate><description>[变更] HIX AI — 补充说明免费 20 积分据报告为每月补充（依据第三方评测）
+[核查] 重新核实 18 个条目（Musicful、Freebuff、MyEdit、Bing Video Creator、FLORA、Gemini 音乐、Groq、Hailuo、HeyGen、Hi3D、HIX、OpenRouter、PixAI + 5 个活动：Kakao ChatGPT、Qoder、CodeBuddy、Media.io、OpenCode）— 依据搜索摘要和官方文档摘要，此外无变更</description></item>
+<item><title>2026-12-21 更新 — 新增 2 个（注册时一次 2 个：RaoMusic、Freebeat），重新核实 10 个条目。美中韩日搜索约 55 次，因网络限制无法直接打开官方页面</title><link>https://free-ai.today/zh/updates/#d2026-12-21</link><guid isPermaLink="false">update-zh/2026-12-21</guid><pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate><description>[新增] RaoMusic — 注册时一次性 50 积分（约 2 首歌），可信度低
+[新增] Freebeat — 注册时一次性 500 积分，音乐视频（10 秒、720p、有水印、非商用）
+[核查] 重新核实 10 个条目（Google Jules、Stitch、Flow 图像、AI Studio 聊天/编程/语音、Grok、Civitai、Media.io 图像、OpenCode）— 依据搜索摘要和官方文档摘要，无变更</description></item>
+<item><title>2026-12-20 更新 — 无新增和变更，重新核实 14 个条目（含 3 个推广活动）。美中韩日搜索约 35 次，因网络限制无法直接打开官方页面</title><link>https://free-ai.today/zh/updates/#d2026-12-20</link><guid isPermaLink="false">update-zh/2026-12-20</guid><pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate><description>[核查] 重新核实 14 个条目（Gamma、Gemini 应用图像、Sorceress、tts.ai、元宝图像、Perso、Gemini Notebook 2 种、Genspark、GitHub Copilot、Copilot 图像、CodeBuddy、OpenCode、Media.io）— 依据搜索摘要和官方文档摘要，无变更</description></item>
+<item><title>2026-12-19 更新 — 无新增，更正 1 处（标注 Fish Audio API 免费结束日已过），重新核实 14 个条目。美中韩日搜索约 45 次</title><link>https://free-ai.today/zh/updates/#d2026-12-19</link><guid isPermaLink="false">update-zh/2026-12-19</guid><pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate><description>[更正] Fish Audio — API 免费模型 s2.1-pro-free 公告的结束日（11/30）已过，更正标题，是否延长未核实（可信度下调）
+[核查] 重新核实 14 个条目（Duck.ai、Dzine 图像/视频、Antigravity、Dreamina 图像、Qoder、Media.io、CodeBuddy、OpenCode、EaseMate、Bandicam 图像/视频、Copilot Audio、Devin Desktop）</description></item>
+<item><title>2026-12-18 更新 — 变更 2 处（反映 Google Flow 停用 Veo 3.1 Fast、Quality，更正 Zoo 免费积分），无新增，重新核实 10 个条目。美中韩日搜索约 50 次</title><link>https://free-ai.today/zh/updates/#d2026-12-18</link><guid isPermaLink="false">update-zh/2026-12-18</guid><pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate><description>[变更] Google Flow — 12/5 停用 Veo 3.1 Fast、Quality 和 Omni Flash 1.1，免费每天 50 积分可用 Veo 3.1 Lite（720p，10 积分）和 Omni Flash 1.2
+[更正] Zoo — 将免费额度更正为每月约 $10 等值的 Zookeeper 积分
+[核查] 重新核实 10 个条目（Claude、ChatGPT 图像、Cursor、DeepSeek、Lovart、Clipchamp、ZCode、Suno 等）。官方页面无法直接访问，依据搜索摘要和报道</description></item>
+<item><title>2026-12-11 更新 — 无新增，变更 1 处（Vozo 可信度下调），重新核实 11 个条目 — 无法直接访问外部网站，依据搜索摘要。美中韩日搜索约 55 次</title><link>https://free-ai.today/zh/updates/#d2026-12-11</link><guid isPermaLink="false">update-zh/2026-12-11</guid><pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate><description>[变更] Vozo — 官方文档写有网页 AI 配音和口型同步需要更高方案，免费 20 点数能否实际生成说法不一，因此下调可信度
+[核查] 重新核实 11 个条目（Clipdrop、Bing Image Creator、CLOVA Dubbing、MiniMax Code、K-EXAONE、Arena 聊天/图像、OpenCode、Qoder、Kakao ChatGPT、Vozo）— 数值无变更。Musicful、Perso、Tencent 元宝、Bandicam AI 2 种、ChatGPT Images、Claude 因未能确认数值，保留原 lastVerified</description></item>
+<item><title>2026-12-10 更新 — 无新增和变更，重新核实 7 个条目 — 无法直接访问外部网站，依据搜索摘要。美中韩日搜索约 48 次</title><link>https://free-ai.today/zh/updates/#d2026-12-10</link><guid isPermaLink="false">update-zh/2026-12-10</guid><pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate><description>[核查] 重新核实 7 个条目（Arena Video、Google Vids、Claude、Venice、Vmake、Tunee、VOICEVOX）— 无变更。Musicful、Perso、MiniMax Code、Tencent 元宝、Vozo、Bandicam AI 2 种、ChatGPT Images 以及 promo 条目（Kakao ChatGPT、OpenCode、Qoder、CodeBuddy、Media.io）因未能确认数值，保留原 lastVerified</description></item>
+<item><title>2026-12-09 更新 — 无新增，结束 1 个（Ideogram 取消新注册免费积分），重新核实 12 个条目 — 无法直接访问外部网站，依据搜索摘要。美中韩日搜索约 50 次</title><link>https://free-ai.today/zh/updates/#d2026-12-09</link><guid isPermaLink="false">update-zh/2026-12-09</guid><pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate><description>[结束] Ideogram — 自 2026-11-26 起新注册账号没有免费积分（仅原有免费账号保留每周 30 积分）
+[核查] 重新核实 12 个条目（Soundful、Soundverse、Stable Audio、Tensor.Art、Agnes 3 种、ttsMP3、Craiyon、VocalRemover、CodeBuddy、Media.io）— 无变更。Musicful、Perso、MiniMax Code、Tencent 元宝、Google Vids、Qoder、OpenCode 和 Kakao ChatGPT promo 因未能确认数值，保留原 lastVerified</description></item>
+<item><title>2026-12-08 更新 — 无新增，变更 1 处（标注 Ollama 免费是否持续不确定），重新核实 10 个条目 — 无法直接访问外部网站，依据搜索摘要。美中韩日搜索 44 次</title><link>https://free-ai.today/zh/updates/#d2026-12-08</link><guid isPermaLink="false">update-zh/2026-12-08</guid><pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate><description>[变更] Ollama Cloud — 有第三方报道称 10 月底取消了注册赠送的入门积分，因此下调可信度并标注需要核实
+[核查] 重新核实 10 个条目（Noiz、Ondoku、PicLumen、Pippit、Reve、Rovo Dev、Runway 2 种、wrtn、Ollama）— 除上述变更外不变。Musicful、Perso、Craiyon、Google Vids、MiniMax Code 和 5 个 promo 因未能确认数值，保留原 lastVerified</description></item>
+<item><title>2026-12-07 更新 — 新增 1 个（Tad AI 音乐），变更 2 处 — 更正 Inception 现行模型、确定 MakerWorld 体验 2 次，重新核实 21 个条目。美中韩日搜索 53 次，无法直接访问外部网站，依据搜索摘要</title><link>https://free-ai.today/zh/updates/#d2026-12-07</link><guid isPermaLink="false">update-zh/2026-12-07</guid><pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate><description>[新增] Tad AI — 新增免费方案每月 21 积分（最多 2 首歌），商用方面官方与第三方说法矛盾
+[变更] Inception — 1 亿 token 免费不变，更正为新用户不能使用 Mercury 2、2.5，现行模型为 Mercury 3
+[变更] MakerWorld MakerLab — 确定 Image to 3D 每个账号免费体验 2 次
+[核查] 重新核实 21 个条目（Lumo、Kilo Code、Loudly、LTX Studio 2 种、Canva 2 种、Magic Hour、Manus、Neural4D、ChatGPT for Kakao、CodeBuddy、Qoder、Media.io、OpenCode、Suno、ElevenLabs 3 种等）— 除上述变更外不变。Musicful、Perso、wrtn 因未能确认数值，保留原 lastVerified</description></item>
+<item><title>2026-12-06 更新 — 无新增，重新核实 14 个条目 — 无法直接访问外部网站，依据搜索摘要。美中韩日搜索 31 次</title><link>https://free-ai.today/zh/updates/#d2026-12-06</link><guid isPermaLink="false">update-zh/2026-12-06</guid><pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate><description>[核查] 重新核实 14 个条目（Kling 图像、视频、Wan、Coverr、Creatify、DeeVid、EaseMate、Moescape、Emergent、Genra、BandLab SongStarter、Z.ai、OpenCode、Media.io）— 无变更</description></item>
+<item><title>2026-12-05 更新 — 无新增，重新核实 12 个条目 — 无法直接访问外部网站，依据搜索摘要。美中韩日搜索 31 次</title><link>https://free-ai.today/zh/updates/#d2026-12-05</link><guid isPermaLink="false">update-zh/2026-12-05</guid><pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate><description>[核查] 重新核实 12 个条目（Vrew 2 种、Base44、Bolt.new、Cartesia、ChatGPT、Cohere、ChatGPT for Kakao、CodeBuddy、Media.io、Qoder、OpenCode）— 无变更</description></item>
+<item><title>2026-12-04 更新 — 无新增，重新核实 14 个条目 — 备注 AI Studios 免费积分标注矛盾。美中韩日搜索 30 次以上，无法直接访问外部网站，依据搜索摘要</title><link>https://free-ai.today/zh/updates/#d2026-12-04</link><guid isPermaLink="false">update-zh/2026-12-04</guid><pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate><description>[变更] AI Studios — 备注官方帮助文档说明注册送 12 积分、有水印，与价格页面（16 积分）矛盾
+[核查] 重新核实 14 个条目（Vheer 2 种、WaveSpeed、YouTube Shorts、AI Studios、AI21、AI Horde、AIVA、Atoms + 5 个活动：KakaoTalk ChatGPT、CodeBuddy、Media.io、OpenCode、Qoder）— 除 AI Studios 外无变更</description></item>
+<item><title>2026-12-03 更新 — 无新增，重新核实 14 个条目 — 备注 Qoder 后续隐身模型（HungerG）活动结束。美中韩日搜索 30 次以上，无法直接访问外部网站，依据搜索摘要</title><link>https://free-ai.today/zh/updates/#d2026-12-03</link><guid isPermaLink="false">update-zh/2026-12-03</guid><pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate><description>[变更] Qoder — 备注后续隐身模型 HungerG 免费活动（11/23~11/30）结束，Qoduck 是否持续未核实
+[核查] 重新核实 14 个条目（Typecast、v0、Venice、Viggle、Pixelbin、3D AI Studio、Firefly 2 种、Vidu + 5 个活动：OpenCode、Qoder、KakaoTalk ChatGPT、CodeBuddy、Media.io）— 除 Qoder 外无变更</description></item>
+<item><title>2026-12-02 更新 — 无新增，重新核实 13 个条目 — 备注 Media.io 水印标注矛盾。美中韩日搜索 35 次以上，无法直接访问外部网站，依据搜索摘要</title><link>https://free-ai.today/zh/updates/#d2026-12-02</link><guid isPermaLink="false">update-zh/2026-12-02</guid><pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate><description>[变更] Media.io — 新增备注：各页面对免费成果水印的说明互相矛盾
+[核查] 重新核实 13 个条目（YuE2、Qwen Chat、Qwen Chat 图像、Raphael、Trae、TTSMaker、Udio、Genspark、SeaArt 图像/视频、Upscayl、KakaoTalk ChatGPT、CodeBuddy）— 除 Media.io 外无变更</description></item>
+<item><title>2026-12-01 更新 — 更正 Recraft 免费额度（每天 30 积分），重新核实 13 个条目 — 美中韩日搜索 40 余次，无法直接访问外部网站，依据搜索摘要</title><link>https://free-ai.today/zh/updates/#d2026-12-01</link><guid isPermaLink="false">update-zh/2026-12-01</guid><pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate><description>[变更] Recraft — 按官方文档更正为免费账号每天 30 积分（原“每种风格每天 3 次”的标注无法从官方确认）
+[核查] 重新核实 13 个条目（Qwen Chat 视频、remove.bg、Replit、Rodin、TopMediai、Tripo、Treblo + 5 个活动：CodeBuddy、KakaoTalk ChatGPT、Media.io、OpenCode、Qoder）— 除 Recraft 外无变更</description></item>
+<item><title>2026-11-30 更新 — 无新增和变更，重新核实 17 个条目 — 美中韩日搜索 50 余次，无法直接访问外部网站，依据搜索摘要</title><link>https://free-ai.today/zh/updates/#d2026-11-30</link><guid isPermaLink="false">update-zh/2026-11-30</guid><pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate><description>[核查] 重新核实 17 个条目（Meta SAM 3D、Meta Vibes、CapCut Seedance、Meta Muse、OpenAI.fm、Perchance、Perplexity、PixVerse、Playground、Poe、Pollinations、Pollo AI + 5 个活动：CodeBuddy、KakaoTalk ChatGPT、Media.io、OpenCode、Qoder）— 无变更</description></item>
+<item><title>2026-11-29 更新 — 无新增和变更，重新核实 14 个条目 — 美中韩日搜索 40 余次，无法直接访问外部网站，依据搜索摘要</title><link>https://free-ai.today/zh/updates/#d2026-11-29</link><guid isPermaLink="false">update-zh/2026-11-29</guid><pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate><description>[核查] 重新核实 14 个条目（Felo 图像、Mistral Vibe、Monica、Mubert、Mureka、MusicGPT、Napkin、NightCafe、OpenAI Codex + 5 个活动：CodeBuddy、KakaoTalk ChatGPT、Media.io、OpenCode、Qoder）— 无变更</description></item>
+<item><title>2026-11-28 更新 — 无新增和变更，重新核实 15 个条目 — 美中韩日搜索 40 余次，无法直接访问外部网站，依据搜索摘要</title><link>https://free-ai.today/zh/updates/#d2026-11-28</link><guid isPermaLink="false">update-zh/2026-11-28</guid><pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate><description>[核查] 重新核实 15 个条目（Stable Audio 3 HF、Krea 3D、Meta AI 聊天/图像、Mistral Vibe、Copilot、LuvVoice、MiniMax Audio 音乐/语音、Lovart 视频 + 5 个活动：CodeBuddy、KakaoTalk ChatGPT、Media.io、OpenCode、Qoder）— 无变更</description></item>
+<item><title>2026-11-27 更新 — 无新增和变更，重新核实 13 个条目 — 美中韩日搜索 50 余次，无法直接访问外部网站，依据搜索摘要</title><link>https://free-ai.today/zh/updates/#d2026-11-27</link><guid isPermaLink="false">update-zh/2026-11-27</guid><pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate><description>[核查] 重新核实 13 个条目（Google Flow、Meshy、Lovable、Leonardo 图像/视频、Marble、Magnific、MiniMax Music 3 HF、Grok Imagine、Qoder、OpenCode、Media.io、KakaoTalk ChatGPT 活动）— 无变更</description></item>
+<item><title>2026-11-26 更新 — 无新增，补充 3 个条目的内容（Google 搜索 Nano Banana 2.1、HappyShrimp 注册积分作废、Kiro 体验）+ 重新核实 14 个条目 — 美中韩日搜索 50 余次，无法直接访问外部网站，依据搜索摘要</title><link>https://free-ai.today/zh/updates/#d2026-11-26</link><guid isPermaLink="false">update-zh/2026-11-26</guid><pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate><description>[变更] Google 搜索 AI 模式 — 反映采用 Nano Banana 2.1 的报道（免费额度数值未公开，保留原 25 张）
+[变更] HappyShrimp — 新增关于条款规定新注册积分 24 小时后作废的报告，下调可信度
+[变更] Kiro — 新增报告：自 11/1 起首次转为付费时赠送 500 体验积分
+[核查] 重新核实 14 个条目（Krea 图像、Qwen-Image、Qwen3-TTS、ACE-Step、YouTube Dream Track、HF Spaces、CodeBuddy、Qoder、OpenCode、Media.io、KakaoTalk ChatGPT 活动等）— 无变更</description></item>
+<item><title>2026-11-25 更新 — 无新增和变更，重新核实 7 个条目 — 美中韩日搜索 50 余次，无法直接访问外部网站，依据搜索摘要</title><link>https://free-ai.today/zh/updates/#d2026-11-25</link><guid isPermaLink="false">update-zh/2026-11-25</guid><pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate><description>[核查] 重新核实 7 个条目（HuggingChat、ChatGPT for Kakao 活动、Media.io、CodeBuddy、Kimi、Hugging Face Spaces 3D、视频）— 无变更</description></item>
+<item><title>2026-11-24 更新 — 无新增，更正 Ideogram 免费额度（每周 30 积分、仅限 Google/Apple 注册）+ 重新核实 12 个条目 — 美中韩日搜索 40 余次，无法直接访问外部网站，依据搜索摘要</title><link>https://free-ai.today/zh/updates/#d2026-11-24</link><guid isPermaLink="false">update-zh/2026-11-24</guid><pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate><description>[变更] Ideogram — 按官方帮助文档更正为免费每周 30 积分，仅发放给用 Google、Apple 账号注册的用户（不含 Microsoft、邮箱注册）（修改原“每周 10 慢速积分”标注）
+[变更] Qoder — 免费 Qoduck 活动：反映 11/11 报道称其为 Qwen4-Max-Preview，以及限时积分折扣的报告（结束日期仍未公布）
+[变更] HuggingChat — 新增注意说明：据报告 10/15 取消免费每月积分（第三方，未核实），下调可信度
+[核查] 重新核实 12 个条目（Gemini 免费 Flash-Lite 限制、ImagineArt、Hume、Hunyuan 3D、Flow Music + 活动 CodeBuddy、OpenCode、Media.io、ChatGPT for Kakao — 无变动）— Musicful、Dream Track、Perso、ACE-Step、HappyShrimp、YuE2、Qwen-Image、Google 搜索 Nano Banana 因依据不足未更新</description></item>
+<item><title>2026-11-23 更新 — 无新增，更正 HeyGen 免费配额标注 + 重新核实 14 个条目 — 美中韩日搜索 50 余次，无法直接访问外部网站，依据搜索摘要</title><link>https://free-ai.today/zh/updates/#d2026-11-23</link><guid isPermaLink="false">update-zh/2026-11-23</guid><pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate><description>[变更] HeyGen — 按官方帮助文档更正为免费每月 1~3 个视频，因地区而异（不是积分制）
+[核查] 重新核实 14 个条目（Groq、OpenRouter、HIX、Hi3D、Hailuo、PixAI、AI Studio 编程/语音 + 活动 Qoder、CodeBuddy、OpenCode、Media.io、ChatGPT for Kakao — 无变动，活动结束日期仍未公布）— Musicful、Dream Track、Perso、ACE-Step、Flow Music、Happyshrimp 因依据不足未更新</description></item>
+<item><title>2026-11-22 更新 — 无新增，更正 Bing Video Creator 免费额度标注 + 重新核实 14 个条目 — 美中韩日搜索 50 余次，无法直接访问外部网站，依据搜索摘要</title><link>https://free-ai.today/zh/updates/#d2026-11-22</link><guid isPermaLink="false">update-zh/2026-11-22</guid><pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate><description>[变更] Bing Video Creator — 按 Microsoft 官方介绍更正：标准速度免费，快速生成使用 Rewards 积分（偶尔有免费积分），删除“快速 10 次免费”字样。受 Sora 2 终止影响，实际能否运行仍未核实
+[核查] 重新核实 14 个条目（Flow 图像、Jules、Stitch、FLORA、Civitai、AI Studio 聊天、Grok、Gemini 音乐 + 活动 Qoder Qoduck、CodeBuddy、OpenCode、Media.io、ChatGPT for Kakao — 无变动，活动结束日期仍未公布）— Musicful、Dream Track、Perso、PixAI、AI Studio 编程/语音因依据不足未更新</description></item>
+<item><title>2026-11-21 更新 — 无新增，更正 Copilot Free 聊天额度标注 + 重新核实 10 个条目 — 美中韩日搜索 50 余次，无法直接访问外部网站，依据搜索摘要</title><link>https://free-ai.today/zh/updates/#d2026-11-21</link><guid isPermaLink="false">update-zh/2026-11-21</guid><pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate><description>[变更] GitHub Copilot Free — 价格方案页面不再写“聊天 50 次”，只标注“有限的聊天和智能体使用（AI 积分）”，自动补全每月 2,000 次不变
+[核查] 重新核实 10 个条目（Gemini Notebook 聊天、音频，Genspark，Copilot 图像 + 活动 Qoder Qoduck、CodeBuddy、OpenCode、ChatGPT for Kakao、Media.io — 无变动，活动结束日期仍未公布）— Musicful、Dream Track、Perso、Civitai、PixAI、Gemini 音乐、AI Studio 3 种、Flow 图像因依据不足未更新</description></item>
+</channel></rss>
